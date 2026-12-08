@@ -1,0 +1,122 @@
+import React from 'react';
+import { ExternalLink, RotateCcw } from 'lucide-react';
+import { MEDICAL_APP_URL } from '../config';
+import { useLanguage } from '../context/LanguageContext';
+import type { RotationType } from '../types/clinical';
+
+interface TopNavHeaderProps {
+  activeRotation: RotationType;
+  onNavigateHome: () => void;
+  onSelectSurgical: () => void;
+  onResetCurrent?: () => void;
+}
+
+export const TopNavHeader: React.FC<TopNavHeaderProps> = ({
+  activeRotation,
+  onNavigateHome,
+  onSelectSurgical,
+  onResetCurrent,
+}) => {
+  const { lang, setLang, t } = useLanguage();
+
+  return (
+    <header className="no-print sticky top-0 z-30 bg-white/95 backdrop-blur-md border-b border-[#E2E8F0]">
+      <div className="max-w-5xl mx-auto px-3 sm:px-6 h-14 flex items-center justify-between gap-2 sm:gap-6">
+        {/* Zone 1: Brand wordmark */}
+        <button
+          type="button"
+          onClick={onNavigateHome}
+          className="font-display text-base sm:text-xl font-bold tracking-tight text-[#0F172A] hover:text-[#006A5B] transition-colors duration-150 whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#006A5B] rounded-sm"
+        >
+          {t.nav.brand}
+        </button>
+
+        {/* Zone 2: Concise single-line navigation links */}
+        <nav
+          aria-label={t.nav.navAriaLabel}
+          className="hidden md:flex items-center gap-6 text-sm font-medium text-[#64748B]"
+        >
+          <button
+            type="button"
+            onClick={onNavigateHome}
+            className={`whitespace-nowrap shrink-0 py-1 border-b-2 transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#006A5B] ${
+              activeRotation === 'home'
+                ? 'border-[#006A5B] text-[#006A5B] font-semibold'
+                : 'border-transparent hover:text-[#0F172A]'
+            }`}
+          >
+            {t.nav.home}
+          </button>
+          <button
+            type="button"
+            onClick={onSelectSurgical}
+            className={`whitespace-nowrap shrink-0 py-1 border-b-2 transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#006A5B] ${
+              activeRotation === 'surgical'
+                ? 'border-[#006A5B] text-[#006A5B] font-semibold'
+                : 'border-transparent hover:text-[#0F172A]'
+            }`}
+          >
+            {t.nav.surgicalRotation}
+          </button>
+          <a
+            href={MEDICAL_APP_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1 whitespace-nowrap shrink-0 py-1 border-b-2 border-transparent hover:text-[#006A5B] transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#006A5B]"
+          >
+            <span>{t.nav.medicalRotation}</span>
+            <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
+          </a>
+        </nav>
+
+        {/* Zone 3: Compact EN | کوردی toggle + 1 primary contextual action */}
+        <div className="flex items-center gap-2 shrink-0">
+          <div
+            role="group"
+            aria-label={t.nav.toggleAriaLabel}
+            dir="ltr"
+            className="inline-flex items-center p-0.5 rounded-full bg-[#F8FAFC] border border-[#E2E8F0] shrink-0"
+          >
+            <button
+              id="lang-en-btn"
+              type="button"
+              aria-pressed={lang === 'en'}
+              onClick={() => setLang('en')}
+              className={`px-2.5 py-1 rounded-full text-[11px] font-semibold leading-none transition-all duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#006A5B] ${
+                lang === 'en'
+                  ? 'bg-[#006A5B] text-white shadow-xs'
+                  : 'text-[#64748B] hover:text-[#0F172A]'
+              }`}
+            >
+              EN
+            </button>
+            <button
+              id="lang-ku-btn"
+              type="button"
+              aria-pressed={lang === 'ku'}
+              onClick={() => setLang('ku')}
+              className={`px-2.5 py-1 rounded-full text-[11px] font-semibold leading-none font-['Noto_Sans_Arabic',sans-serif] transition-all duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#006A5B] ${
+                lang === 'ku'
+                  ? 'bg-[#006A5B] text-white shadow-xs'
+                  : 'text-[#64748B] hover:text-[#0F172A]'
+              }`}
+            >
+              کوردی
+            </button>
+          </div>
+
+          {activeRotation !== 'home' && (
+            <button
+              type="button"
+              onClick={onResetCurrent}
+              className="inline-flex items-center gap-1.5 px-2.5 sm:px-3.5 py-1.5 sm:py-2 text-xs sm:text-sm font-semibold text-[#006A5B] bg-[#E6F4F1] border border-[#006A5B]/25 rounded-[14px] hover:bg-[#E6F4F1]/80 transition-colors duration-150 whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#006A5B]"
+            >
+              <RotateCcw className="w-3.5 h-3.5" aria-hidden="true" />
+              <span>{t.nav.newPatient}</span>
+            </button>
+          )}
+        </div>
+      </div>
+    </header>
+  );
+};

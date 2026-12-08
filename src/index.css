@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #006A5B;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #E6F4F1;
+  --color-on-primary-container: #006A5B;
+
+  --color-secondary: #006A5B;
+  --color-on-secondary: #FFFFFF;
+  --color-secondary-container: #E6F4F1;
+  --color-on-secondary-container: #006A5B;
+
+  --color-clinical-teal: #006A5B;
+  --color-medical-blue: #006A5B;
+
+  --color-surface: #F4F7F9;
+  --color-on-surface: #0F172A;
+  --color-on-surface-variant: #64748B;
+  --color-muted: #64748B;
+  --color-surface-container-lowest: #FFFFFF;
+  --color-surface-container-low: #F8FAFC;
+  --color-surface-container: #F8FAFC;
+
+  --color-outline: #E2E8F0;
+  --color-outline-variant: #E2E8F0;
+
+  --color-error: #EF4444;
+  --color-error-container: #FEF2F2;
+  --color-on-error: #FFFFFF;
+
+  --color-success: #006A5B;
+  --color-success-container: #E6F4F1;
+
+  --font-display: "Afacad Flux", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: "Instrument Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-arabic: "Noto Sans Arabic", sans-serif;
+  --font-mono: "Source Code Pro", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    color: #0F172A;
+    background-color: #F4F7F9;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+
+  [dir="rtl"] {
+    font-family: "Noto Sans Arabic", sans-serif;
+    letter-spacing: -0.01em;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  input[type="date"]::-webkit-calendar-picker-indicator,
+  input[type="time"]::-webkit-calendar-picker-indicator {
+    opacity: 0.65;
+    cursor: pointer;
+  }
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 10mm;
+  }
+
+  body {
+    background: #FFFFFF !important;
+    color: #0F172A !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-report-sheet {
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    max-width: 100% !important;
+    width: 100% !important;
+  }
+
+  .print-avoid-break {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

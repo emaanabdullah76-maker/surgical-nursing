@@ -1,0 +1,646 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Surgical Rotation – Step 2: Medical, Surgical &amp; Meds | University of Raparin</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="930962bd5accf1d2===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'clinical-teal': '#0D9488',
+        'medical-blue': '#1D4ED8',
+        'primary': '#006A61',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#E6F4F1',
+        'on-primary-container': '#003732',
+        'secondary': '#1D4ED8',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#EFF6FF',
+        'on-secondary-container': '#1E3A8A',
+        'surface': '#F2F2F7',
+        'on-surface': '#1E293B',
+        'on-surface-variant': '#475569',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F8FAFC',
+        'surface-container': '#F1F5F9',
+        'outline': '#94A3B8',
+        'outline-variant': '#E2E8F0',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'success': '#0D9488',
+        'on-success': '#1D1D1D',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '14px',
+        'lg': '18px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '20px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['17px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-[390px] mx-auto bg-surface flex flex-col justify-between">
+
+    <!-- Top Progress & Main Content -->
+    <div class="flex flex-col gap-gutter-md px-page-margin pt-gutter-lg pb-gutter-xl">
+
+      <!-- 1. Top Progress Bar -->
+      <header class="flex flex-col gap-gutter-xs">
+        <div class="flex items-center justify-between gap-2">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-secondary tabular-nums">
+            Surgical • Step 2 of 3 • Medical, Surgical &amp; Meds
+          </span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant tabular-nums shrink-0">
+            66%
+          </span>
+        </div>
+        <div role="progressbar" aria-valuenow="2" aria-valuemin="1" aria-valuemax="3" aria-label="Surgical rotation progress: Step 2 of 3" class="w-full h-1.5 bg-outline-variant rounded-full overflow-hidden">
+          <div class="h-full w-[66.7%] bg-clinical-teal rounded-full transition-transform duration-surface-enter ease-surface-enter"></div>
+        </div>
+      </header>
+
+      <!-- 2. Card 1: 3. Past Medical History (PMH) -->
+      <section aria-labelledby="pmh-title" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-lowest rounded-lg p-gutter-lg shadow-[0_6px_24px_rgba(0,0,0,0.06)] border border-outline-variant/60 flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-2">
+          <div class="flex items-center gap-2">
+            <span class="w-6 h-6 rounded-full bg-primary-container text-primary flex items-center justify-center font-label text-label-sm tabular-nums shrink-0" aria-hidden="true">3</span>
+            <h1 id="pmh-title" data-design-text-token="title-md" class="font-title text-title-md text-on-surface">
+              Past Medical History (PMH)
+            </h1>
+          </div>
+          <span id="pmh-count-pill" class="px-2 py-0.5 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm tabular-nums">
+            0 selected
+          </span>
+        </div>
+
+        <div id="pmh-grid" class="grid grid-cols-2 gap-2">
+          <!-- Rendered by JS -->
+        </div>
+
+        <label class="w-full flex flex-col gap-1">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">
+            Other
+          </span>
+          <input id="pmh-other-input" type="text" placeholder="Specify any other medical conditions..." class="w-full bg-surface-container-low text-on-surface placeholder:text-on-surface-variant/65 font-body text-body-sm px-3 py-2 rounded border border-outline-variant focus:bg-surface-container-lowest focus:border-clinical-teal focus:ring-2 focus:ring-clinical-teal/20 focus:outline-none transition-colors duration-state-change ease-state-change">
+        </label>
+      </section>
+
+      <!-- 3. Card 2: 4. Past Surgical History (PSH) -->
+      <section aria-labelledby="psh-title" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-lowest rounded-lg p-gutter-lg shadow-[0_6px_24px_rgba(0,0,0,0.06)] border border-outline-variant/60 flex flex-col gap-gutter-md">
+        <div class="flex items-center gap-2">
+          <span class="w-6 h-6 rounded-full bg-secondary-container text-secondary flex items-center justify-center font-label text-label-sm tabular-nums shrink-0" aria-hidden="true">4</span>
+          <h2 id="psh-title" data-design-text-token="title-md" class="font-title text-title-md text-on-surface">
+            Past Surgical History (PSH)
+          </h2>
+        </div>
+
+        <div id="psh-list" class="flex flex-col gap-3">
+          <!-- Rendered by JS -->
+        </div>
+
+        <button id="add-psh-btn" type="button" class="w-full inline-flex items-center justify-center gap-1.5 bg-secondary-container/70 text-on-secondary-container border border-medical-blue/20 font-label text-label-sm px-3 py-2.5 rounded hover:bg-secondary-container transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clinical-teal">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+          <span>Add Procedure</span>
+        </button>
+      </section>
+
+      <!-- 4. Card 3: 5. Medications (Dose, Route, Freq) -->
+      <section aria-labelledby="meds-title" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-lowest rounded-lg p-gutter-lg shadow-[0_6px_24px_rgba(0,0,0,0.06)] border border-outline-variant/60 flex flex-col gap-gutter-md">
+        <div class="flex items-center gap-2">
+          <span class="w-6 h-6 rounded-full bg-primary-container text-primary flex items-center justify-center font-label text-label-sm tabular-nums shrink-0" aria-hidden="true">5</span>
+          <h2 id="meds-title" data-design-text-token="title-md" class="font-title text-title-md text-on-surface">
+            Medications (Dose, Route, Freq)
+          </h2>
+        </div>
+
+        <div id="meds-list" class="flex flex-col gap-3">
+          <!-- Rendered by JS -->
+        </div>
+
+        <button id="add-med-btn" type="button" class="w-full inline-flex items-center justify-center gap-1.5 bg-primary-container/70 text-on-primary-container border border-clinical-teal/25 font-label text-label-sm px-3 py-2.5 rounded hover:bg-primary-container transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clinical-teal">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+          <span>Add Medication</span>
+        </button>
+      </section>
+
+      <!-- 5. Card 4: 6. Allergies & Intolerances -->
+      <section aria-labelledby="allergies-title" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-lowest rounded-lg p-gutter-lg shadow-[0_6px_24px_rgba(0,0,0,0.06)] border border-outline-variant/60 flex flex-col gap-gutter-md">
+        <div class="flex items-center gap-2">
+          <span class="w-6 h-6 rounded-full bg-secondary-container text-secondary flex items-center justify-center font-label text-label-sm tabular-nums shrink-0" aria-hidden="true">6</span>
+          <h2 id="allergies-title" data-design-text-token="title-md" class="font-title text-title-md text-on-surface">
+            Allergies &amp; Intolerances
+          </h2>
+        </div>
+
+        <div id="allergies-list" class="flex flex-col gap-3">
+          <!-- Rendered by JS -->
+        </div>
+
+        <button id="add-allergy-btn" type="button" class="w-full inline-flex items-center justify-center gap-1.5 bg-secondary-container/70 text-on-secondary-container border border-medical-blue/20 font-label text-label-sm px-3 py-2.5 rounded hover:bg-secondary-container transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clinical-teal">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+          <span>Add Allergy</span>
+        </button>
+      </section>
+
+      <!-- Inline Save Feedback -->
+      <div id="save-feedback" role="status" aria-live="polite" class="hidden items-center gap-gutter-sm bg-primary-container text-on-primary-container px-gutter-md py-gutter-sm rounded border border-clinical-teal/30">
+        <span class="material-symbols-outlined text-[18px] text-primary shrink-0" aria-hidden="true">check_circle</span>
+        <span data-design-text-token="body-sm" class="font-body text-body-sm">
+          Step 2 saved. Ready for Step 3: Review of Systems.
+        </span>
+      </div>
+
+    </div>
+
+    <!-- 6. Sticky Bottom Bar -->
+    <footer class="z-20 bg-surface-container-lowest/85 backdrop-blur-xl border-t border-outline-variant/80 px-page-margin pt-gutter-md pb-gutter-lg">
+      <div class="grid grid-cols-[auto_1fr] gap-gutter-md">
+        <button id="back-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-1 bg-surface-container-low text-on-surface border border-outline-variant font-label px-5 py-3.5 rounded-md hover:bg-surface-container active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clinical-teal transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-lg">← Back</span>
+        </button>
+
+        <button id="save-next-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary font-label px-6 py-3.5 rounded-md shadow-[0_6px_20px_rgba(0,106,97,0.22)] hover:bg-on-primary-container active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clinical-teal focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-lg">Save &amp; Next →</span>
+        </button>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      // 1. PMH Grid
+      var pmhOptions = [
+        'Hypertension', 'Diabetes', 'CAD / CHF',
+        'Asthma/COPD', 'CKD', 'Liver Dis.',
+        'Stroke/TIA', 'Cancer', 'Thyroid Dis.'
+      ];
+      var pmhSelected = {};
+      var pmhGrid = document.getElementById('pmh-grid');
+      var pmhCountPill = document.getElementById('pmh-count-pill');
+
+      function renderPmh() {
+        pmhGrid.innerHTML = '';
+        var count = 0;
+        pmhOptions.forEach(function (label) {
+          var isOn = !!pmhSelected[label];
+          if (isOn) count++;
+          var btn = document.createElement('button');
+          btn.type = 'button';
+          btn.setAttribute('aria-pressed', String(isOn));
+          btn.className = 'flex items-center justify-between gap-2 px-3 py-2 rounded border text-left transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clinical-teal ' +
+            (isOn
+              ? 'bg-primary-container/80 border-clinical-teal text-on-primary-container'
+              : 'bg-surface-container-low border-outline-variant text-on-surface hover:bg-surface-container');
+
+          var text = document.createElement('span');
+          text.className = 'font-label text-label-sm leading-tight';
+          text.textContent = label;
+          btn.appendChild(text);
+
+          var dot = document.createElement('span');
+          dot.className = 'w-4 h-4 rounded-full flex items-center justify-center shrink-0 ' +
+            (isOn ? 'bg-clinical-teal text-white' : 'border border-outline bg-surface-container-lowest');
+          dot.setAttribute('aria-hidden', 'true');
+          if (isOn) {
+            dot.innerHTML = '<span class="material-symbols-outlined text-[12px]">check</span>';
+          }
+          btn.appendChild(dot);
+
+          btn.addEventListener('click', function () {
+            pmhSelected[label] = !pmhSelected[label];
+            renderPmh();
+          });
+          pmhGrid.appendChild(btn);
+        });
+        if (pmhCountPill) {
+          pmhCountPill.textContent = count + ' selected';
+        }
+      }
+      renderPmh();
+
+      // 2. PSH Repeatable Sub-cards
+      var pshEntries = [{ procedure: '', year: '', notes: '' }];
+      var pshList = document.getElementById('psh-list');
+
+      function renderPsh() {
+        pshList.innerHTML = '';
+        pshEntries.forEach(function (item, idx) {
+          var card = document.createElement('div');
+          card.className = 'bg-surface-container-low rounded p-3 border border-outline-variant flex flex-col gap-2.5';
+
+          var topRow = document.createElement('div');
+          topRow.className = 'flex items-center justify-between';
+          var title = document.createElement('span');
+          title.className = 'font-label text-label-sm text-secondary tabular-nums';
+          title.textContent = 'Procedure #' + (idx + 1);
+          topRow.appendChild(title);
+
+          if (pshEntries.length > 1) {
+            var rm = document.createElement('button');
+            rm.type = 'button';
+            rm.className = 'text-error font-label text-label-sm px-1.5 py-0.5 rounded-sm hover:bg-error/10';
+            rm.textContent = 'Remove';
+            rm.addEventListener('click', function () {
+              pshEntries.splice(idx, 1);
+              renderPsh();
+            });
+            topRow.appendChild(rm);
+          }
+          card.appendChild(topRow);
+
+          var grid = document.createElement('div');
+          grid.className = 'grid grid-cols-[1fr_92px] gap-2';
+
+          var procLabel = document.createElement('label');
+          procLabel.className = 'flex flex-col gap-1 min-w-0';
+          procLabel.innerHTML = '<span class="font-label text-label-sm text-on-surface">Procedure</span>';
+          var procInput = document.createElement('input');
+          procInput.type = 'text';
+          procInput.value = item.procedure;
+          procInput.placeholder = 'e.g., Appendectomy';
+          procInput.className = 'w-full bg-surface-container-lowest text-on-surface placeholder:text-on-surface-variant/65 font-body text-body-sm px-2.5 py-1.5 rounded-sm border border-outline-variant focus:border-clinical-teal focus:ring-2 focus:ring-clinical-teal/20 focus:outline-none';
+          procInput.addEventListener('input', function (e) { item.procedure = e.target.value; });
+          procLabel.appendChild(procInput);
+          grid.appendChild(procLabel);
+
+          var yearLabel = document.createElement('label');
+          yearLabel.className = 'flex flex-col gap-1 min-w-0';
+          yearLabel.innerHTML = '<span class="font-label text-label-sm text-on-surface">Year</span>';
+          var yearInput = document.createElement('input');
+          yearInput.type = 'text';
+          yearInput.inputMode = 'numeric';
+          yearInput.value = item.year;
+          yearInput.placeholder = 'e.g., 2021';
+          yearInput.className = 'w-full bg-surface-container-lowest text-on-surface placeholder:text-on-surface-variant/65 font-body text-body-sm tabular-nums px-2.5 py-1.5 rounded-sm border border-outline-variant focus:border-clinical-teal focus:ring-2 focus:ring-clinical-teal/20 focus:outline-none';
+          yearInput.addEventListener('input', function (e) { item.year = e.target.value; });
+          yearLabel.appendChild(yearInput);
+          grid.appendChild(yearLabel);
+
+          card.appendChild(grid);
+
+          var notesLabel = document.createElement('label');
+          notesLabel.className = 'flex flex-col gap-1';
+          notesLabel.innerHTML = '<span class="font-label text-label-sm text-on-surface">Notes</span>';
+          var notesArea = document.createElement('textarea');
+          notesArea.rows = 3;
+          notesArea.value = item.notes;
+          notesArea.placeholder = 'Detailed surgical notes, complications, hospital...';
+          notesArea.className = 'w-full bg-surface-container-lowest text-on-surface placeholder:text-on-surface-variant/65 font-body text-body-sm px-2.5 py-2 rounded-sm border border-outline-variant focus:border-clinical-teal focus:ring-2 focus:ring-clinical-teal/20 focus:outline-none resize-y';
+          notesArea.addEventListener('input', function (e) { item.notes = e.target.value; });
+          notesLabel.appendChild(notesArea);
+          card.appendChild(notesLabel);
+
+          pshList.appendChild(card);
+        });
+      }
+      renderPsh();
+
+      document.getElementById('add-psh-btn').addEventListener('click', function () {
+        pshEntries.push({ procedure: '', year: '', notes: '' });
+        renderPsh();
+      });
+
+      // 3. Medications Repeatable Sub-cards
+      var routeOptions = ['Oral', 'IV', 'IM', 'SC', 'Topical', 'Other'];
+      var medEntries = [{ name: '', dose: '', freq: '', route: 'Oral', customRoute: '' }];
+      var medsList = document.getElementById('meds-list');
+
+      function renderMeds() {
+        medsList.innerHTML = '';
+        medEntries.forEach(function (item, idx) {
+          var card = document.createElement('div');
+          card.className = 'bg-surface-container-low rounded p-3 border border-outline-variant flex flex-col gap-2.5';
+
+          var topRow = document.createElement('div');
+          topRow.className = 'flex items-center justify-between';
+          var title = document.createElement('span');
+          title.className = 'font-label text-label-sm text-primary tabular-nums';
+          title.textContent = 'Medication #' + (idx + 1);
+          topRow.appendChild(title);
+
+          if (medEntries.length > 1) {
+            var rm = document.createElement('button');
+            rm.type = 'button';
+            rm.className = 'text-error font-label text-label-sm px-1.5 py-0.5 rounded-sm hover:bg-error/10';
+            rm.textContent = 'Remove';
+            rm.addEventListener('click', function () {
+              medEntries.splice(idx, 1);
+              renderMeds();
+            });
+            topRow.appendChild(rm);
+          }
+          card.appendChild(topRow);
+
+          var nameLabel = document.createElement('label');
+          nameLabel.className = 'flex flex-col gap-1';
+          nameLabel.innerHTML = '<span class="font-label text-label-sm text-on-surface">Medication Name</span>';
+          var nameInput = document.createElement('input');
+          nameInput.type = 'text';
+          nameInput.value = item.name;
+          nameInput.placeholder = 'e.g., Ceftriaxone, Paracetamol...';
+          nameInput.className = 'w-full bg-surface-container-lowest text-on-surface placeholder:text-on-surface-variant/65 font-body text-body-sm px-2.5 py-1.5 rounded-sm border border-outline-variant focus:border-clinical-teal focus:ring-2 focus:ring-clinical-teal/20 focus:outline-none';
+          nameInput.addEventListener('input', function (e) { item.name = e.target.value; });
+          nameLabel.appendChild(nameInput);
+          card.appendChild(nameLabel);
+
+          var dfGrid = document.createElement('div');
+          dfGrid.className = 'grid grid-cols-2 gap-2';
+
+          var doseLabel = document.createElement('label');
+          doseLabel.className = 'flex flex-col gap-1 min-w-0';
+          doseLabel.innerHTML = '<span class="font-label text-label-sm text-on-surface">Dose</span>';
+          var doseInput = document.createElement('input');
+          doseInput.type = 'text';
+          doseInput.value = item.dose;
+          doseInput.placeholder = 'e.g., 1 g';
+          doseInput.className = 'w-full bg-surface-container-lowest text-on-surface placeholder:text-on-surface-variant/65 font-body text-body-sm px-2.5 py-1.5 rounded-sm border border-outline-variant focus:border-clinical-teal focus:ring-2 focus:ring-clinical-teal/20 focus:outline-none';
+          doseInput.addEventListener('input', function (e) { item.dose = e.target.value; });
+          doseLabel.appendChild(doseInput);
+          dfGrid.appendChild(doseLabel);
+
+          var freqLabel = document.createElement('label');
+          freqLabel.className = 'flex flex-col gap-1 min-w-0';
+          freqLabel.innerHTML = '<span class="font-label text-label-sm text-on-surface">Frequency</span>';
+          var freqInput = document.createElement('input');
+          freqInput.type = 'text';
+          freqInput.value = item.freq;
+          freqInput.placeholder = 'e.g., BD / q12h';
+          freqInput.className = 'w-full bg-surface-container-lowest text-on-surface placeholder:text-on-surface-variant/65 font-body text-body-sm px-2.5 py-1.5 rounded-sm border border-outline-variant focus:border-clinical-teal focus:ring-2 focus:ring-clinical-teal/20 focus:outline-none';
+          freqInput.addEventListener('input', function (e) { item.freq = e.target.value; });
+          freqLabel.appendChild(freqInput);
+          dfGrid.appendChild(freqLabel);
+
+          card.appendChild(dfGrid);
+
+          var routeWrap = document.createElement('div');
+          routeWrap.className = 'flex flex-col gap-1.5';
+          var routeTitle = document.createElement('span');
+          routeTitle.className = 'font-label text-label-sm text-on-surface';
+          routeTitle.textContent = 'Route';
+          routeWrap.appendChild(routeTitle);
+
+          var pills = document.createElement('div');
+          pills.className = 'flex flex-wrap gap-1.5';
+          routeOptions.forEach(function (r) {
+            var active = item.route === r;
+            var pill = document.createElement('button');
+            pill.type = 'button';
+            pill.setAttribute('aria-pressed', String(active));
+            pill.className = 'px-2.5 py-1 rounded-full font-label text-label-sm border transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clinical-teal ' +
+              (active
+                ? 'bg-primary text-on-primary border-primary'
+                : 'bg-surface-container-lowest text-on-surface border-outline-variant hover:bg-surface-container');
+            pill.textContent = r;
+            pill.addEventListener('click', function () {
+              item.route = r;
+              renderMeds();
+            });
+            pills.appendChild(pill);
+          });
+          routeWrap.appendChild(pills);
+
+          if (item.route === 'Other') {
+            var customInput = document.createElement('input');
+            customInput.type = 'text';
+            customInput.value = item.customRoute;
+            customInput.placeholder = 'Type custom route (e.g., PR, Nebulized)...';
+            customInput.className = 'w-full mt-1 bg-surface-container-lowest text-on-surface placeholder:text-on-surface-variant/65 font-body text-body-sm px-2.5 py-1.5 rounded-sm border border-clinical-teal/50 focus:border-clinical-teal focus:ring-2 focus:ring-clinical-teal/20 focus:outline-none';
+            customInput.addEventListener('input', function (e) { item.customRoute = e.target.value; });
+            routeWrap.appendChild(customInput);
+          }
+
+          card.appendChild(routeWrap);
+          medsList.appendChild(card);
+        });
+      }
+      renderMeds();
+
+      document.getElementById('add-med-btn').addEventListener('click', function () {
+        medEntries.push({ name: '', dose: '', freq: '', route: 'Oral', customRoute: '' });
+        renderMeds();
+      });
+
+      // 4. Allergies Repeatable Sub-cards
+      var allergenCats = ['Meds', 'Food', 'Env', 'Other'];
+      var allergyEntries = [{ category: 'Meds', allergen: '', bullets: [''], note: '' }];
+      var allergiesList = document.getElementById('allergies-list');
+
+      function renderAllergies() {
+        allergiesList.innerHTML = '';
+        allergyEntries.forEach(function (item, idx) {
+          var card = document.createElement('div');
+          card.className = 'bg-surface-container-low rounded p-3 border border-outline-variant flex flex-col gap-2.5';
+
+          var topRow = document.createElement('div');
+          topRow.className = 'flex items-center justify-between';
+          var title = document.createElement('span');
+          title.className = 'font-label text-label-sm text-secondary tabular-nums';
+          title.textContent = 'Allergy #' + (idx + 1);
+          topRow.appendChild(title);
+
+          if (allergyEntries.length > 1) {
+            var rm = document.createElement('button');
+            rm.type = 'button';
+            rm.className = 'text-error font-label text-label-sm px-1.5 py-0.5 rounded-sm hover:bg-error/10';
+            rm.textContent = 'Remove';
+            rm.addEventListener('click', function () {
+              allergyEntries.splice(idx, 1);
+              renderAllergies();
+            });
+            topRow.appendChild(rm);
+          }
+          card.appendChild(topRow);
+
+          // Allergen category pills + input
+          var allergenWrap = document.createElement('div');
+          allergenWrap.className = 'flex flex-col gap-1.5';
+          var allergenTitle = document.createElement('span');
+          allergenTitle.className = 'font-label text-label-sm text-on-surface';
+          allergenTitle.textContent = 'Allergen';
+          allergenWrap.appendChild(allergenTitle);
+
+          var catPills = document.createElement('div');
+          catPills.className = 'flex flex-wrap gap-1.5';
+          allergenCats.forEach(function (cat) {
+            var active = item.category === cat;
+            var pill = document.createElement('button');
+            pill.type = 'button';
+            pill.setAttribute('aria-pressed', String(active));
+            pill.className = 'px-2.5 py-1 rounded-full font-label text-label-sm border transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clinical-teal ' +
+              (active
+                ? 'bg-secondary text-on-secondary border-secondary'
+                : 'bg-surface-container-lowest text-on-surface border-outline-variant hover:bg-surface-container');
+            pill.textContent = cat;
+            pill.addEventListener('click', function () {
+              item.category = cat;
+              renderAllergies();
+            });
+            catPills.appendChild(pill);
+          });
+          allergenWrap.appendChild(catPills);
+
+          var allergenInput = document.createElement('input');
+          allergenInput.type = 'text';
+          allergenInput.value = item.allergen;
+          allergenInput.placeholder = 'Enter allergen name (e.g., Penicillin, Peanuts)...';
+          allergenInput.className = 'w-full bg-surface-container-lowest text-on-surface placeholder:text-on-surface-variant/65 font-body text-body-sm px-2.5 py-1.5 rounded-sm border border-outline-variant focus:border-clinical-teal focus:ring-2 focus:ring-clinical-teal/20 focus:outline-none';
+          allergenInput.addEventListener('input', function (e) { item.allergen = e.target.value; });
+          allergenWrap.appendChild(allergenInput);
+          card.appendChild(allergenWrap);
+
+          // Reaction: dynamic bullets + description textarea
+          var reactWrap = document.createElement('div');
+          reactWrap.className = 'flex flex-col gap-1.5';
+          var reactTitle = document.createElement('span');
+          reactTitle.className = 'font-label text-label-sm text-on-surface';
+          reactTitle.textContent = 'Reaction';
+          reactWrap.appendChild(reactTitle);
+
+          item.bullets.forEach(function (bVal, bIdx) {
+            var bRow = document.createElement('div');
+            bRow.className = 'flex items-center gap-2';
+
+            var dot = document.createElement('span');
+            dot.className = 'w-2 h-2 rounded-full bg-clinical-teal shrink-0';
+            dot.setAttribute('aria-hidden', 'true');
+            bRow.appendChild(dot);
+
+            var bInput = document.createElement('input');
+            bInput.type = 'text';
+            bInput.value = bVal;
+            bInput.placeholder = 'e.g., Urticaria, Bronchospasm...';
+            bInput.className = 'flex-1 min-w-0 bg-surface-container-lowest text-on-surface placeholder:text-on-surface-variant/65 font-body text-body-sm px-2.5 py-1.5 rounded-sm border border-outline-variant focus:border-clinical-teal focus:ring-2 focus:ring-clinical-teal/20 focus:outline-none';
+            bInput.addEventListener('input', function (e) { item.bullets[bIdx] = e.target.value; });
+            bRow.appendChild(bInput);
+
+            var delBtn = document.createElement('button');
+            delBtn.type = 'button';
+            delBtn.setAttribute('aria-label', 'Remove reaction bullet');
+            delBtn.className = 'w-6 h-6 rounded-full flex items-center justify-center text-on-surface-variant hover:text-error shrink-0';
+            delBtn.innerHTML = '<span class="material-symbols-outlined text-[16px]" aria-hidden="true">close</span>';
+            delBtn.addEventListener('click', function () {
+              if (item.bullets.length > 1) {
+                item.bullets.splice(bIdx, 1);
+              } else {
+                item.bullets[0] = '';
+              }
+              renderAllergies();
+            });
+            bRow.appendChild(delBtn);
+
+            reactWrap.appendChild(bRow);
+          });
+
+          var addBBtn = document.createElement('button');
+          addBBtn.type = 'button';
+          addBBtn.className = 'self-start inline-flex items-center gap-1 px-2.5 py-1 rounded-sm bg-surface-container-lowest border border-outline-variant text-primary font-label text-label-sm hover:bg-primary-container transition-colors duration-state-change';
+          addBBtn.innerHTML = '<span class="material-symbols-outlined text-[14px]" aria-hidden="true">add</span><span>Add Bullet</span>';
+          addBBtn.addEventListener('click', function () {
+            item.bullets.push('');
+            renderAllergies();
+          });
+          reactWrap.appendChild(addBBtn);
+
+          var reactNote = document.createElement('textarea');
+          reactNote.rows = 2;
+          reactNote.value = item.note;
+          reactNote.placeholder = 'Additional reaction description or severity note...';
+          reactNote.className = 'w-full mt-1 bg-surface-container-lowest text-on-surface placeholder:text-on-surface-variant/65 font-body text-body-sm px-2.5 py-1.5 rounded-sm border border-outline-variant focus:border-clinical-teal focus:ring-2 focus:ring-clinical-teal/20 focus:outline-none resize-y';
+          reactNote.addEventListener('input', function (e) { item.note = e.target.value; });
+          reactWrap.appendChild(reactNote);
+
+          card.appendChild(reactWrap);
+          allergiesList.appendChild(card);
+        });
+      }
+      renderAllergies();
+
+      document.getElementById('add-allergy-btn').addEventListener('click', function () {
+        allergyEntries.push({ category: 'Meds', allergen: '', bullets: [''], note: '' });
+        renderAllergies();
+      });
+
+      // Save feedback
+      var saveBtn = document.getElementById('save-next-btn');
+      var feedback = document.getElementById('save-feedback');
+      if (saveBtn && feedback) {
+        saveBtn.addEventListener('click', function () {
+          feedback.classList.remove('hidden');
+          feedback.classList.add('flex');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

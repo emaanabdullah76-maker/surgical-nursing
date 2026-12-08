@@ -1,0 +1,6 @@
+{
+  "name": "Adult Clinic Assessment — University of Raparin",
+  "description": "Clinical history, examination, and printable A4 PDF summary application for Medical and Surgical nursing rotations at University of Raparin, College of Nursing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

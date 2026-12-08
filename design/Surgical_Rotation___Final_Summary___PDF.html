@@ -1,0 +1,437 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Surgical Clinical History &amp; Examination – PDF Summary | University of Raparin</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="930962bd5accf1d2===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'clinical-teal': '#0D9488',
+        'medical-blue': '#1D4ED8',
+        'primary': '#006A61',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#E6F4F1',
+        'on-primary-container': '#003732',
+        'secondary': '#1D4ED8',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#EFF6FF',
+        'on-secondary-container': '#1E3A8A',
+        'surface': '#F2F2F7',
+        'on-surface': '#1E293B',
+        'on-surface-variant': '#475569',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F8FAFC',
+        'surface-container': '#F1F5F9',
+        'outline': '#94A3B8',
+        'outline-variant': '#E2E8F0',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'success': '#0D9488',
+        'on-success': '#1D1D1D',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '14px',
+        'lg': '18px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '20px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['17px', { lineHeight: '22px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    @media print {
+      body { background: #FFFFFF !important; }
+      .no-print { display: none !important; }
+      #surgical-pdf-report {
+        box-shadow: none !important;
+        border: none !important;
+        margin: 0 !important;
+        max-width: 100% !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-[390px] mx-auto bg-surface flex flex-col justify-between">
+
+    <!-- Main Report Container -->
+    <div class="flex flex-col gap-gutter-md px-page-margin pt-gutter-lg pb-gutter-xl">
+
+      <!-- Top Action Header -->
+      <header class="no-print flex items-center justify-between gap-2">
+        <div class="flex flex-col">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-secondary">
+            Surgical Rotation • Final Report
+          </span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">
+            A4 Printable Clinical Summary
+          </span>
+        </div>
+        <span class="px-2.5 py-1 rounded-full bg-primary-container text-on-primary-container font-label text-label-sm">
+          Ready
+        </span>
+      </header>
+
+      <!-- Printable A4 Report Card -->
+      <article id="surgical-pdf-report" aria-label="Surgical Clinical History and Examination Report" class="bg-surface-container-lowest rounded-lg p-4 shadow-[0_6px_24px_rgba(0,0,0,0.06)] border border-outline-variant/80 flex flex-col gap-4">
+        <!-- Report Header -->
+        <header class="border-b-2 border-medical-blue pb-3 flex flex-col gap-1">
+          <div class="flex items-center gap-2">
+            <span class="w-7 h-7 rounded-full bg-secondary-container text-secondary flex items-center justify-center shrink-0" aria-hidden="true">
+              <span class="material-symbols-outlined text-[16px]">school</span>
+            </span>
+            <h1 data-design-text-token="title-md" class="font-title text-title-md text-secondary leading-snug">
+              University of Raparin — College of Nursing
+            </h1>
+          </div>
+          <p data-design-text-token="label-md" class="font-label text-label-md text-on-surface">
+            Surgical Clinical History &amp; Examination
+          </p>
+        </header>
+
+        <!-- Clinical & Patient Identification Table -->
+        <section aria-label="Clinical and Patient Identification" class="rounded border border-outline-variant overflow-hidden">
+          <div class="bg-secondary-container/80 text-on-secondary-container px-2.5 py-1.5 font-label text-label-sm border-b border-outline-variant">
+            Clinical Header &amp; Patient Identification
+          </div>
+          <div class="grid grid-cols-2 divide-x divide-y divide-outline-variant text-[11px] leading-snug">
+            <div class="p-2 flex flex-col gap-0.5">
+              <span class="font-label text-on-surface-variant">Student</span>
+              <span id="sum-student" class="font-medium text-on-surface">—</span>
+            </div>
+            <div class="p-2 flex flex-col gap-0.5">
+              <span class="font-label text-on-surface-variant">Examiner</span>
+              <span id="sum-examiner" class="font-medium text-on-surface">—</span>
+            </div>
+            <div class="p-2 flex flex-col gap-0.5">
+              <span class="font-label text-on-surface-variant">Rotation</span>
+              <span id="sum-rotation" class="font-medium text-on-surface">—</span>
+            </div>
+            <div class="p-2 flex flex-col gap-0.5">
+              <span class="font-label text-on-surface-variant">Ward</span>
+              <span id="sum-ward" class="font-medium text-on-surface">—</span>
+            </div>
+            <div class="p-2 flex flex-col gap-0.5">
+              <span class="font-label text-on-surface-variant">MRN</span>
+              <span id="sum-mrn" class="font-medium text-on-surface tabular-nums">—</span>
+            </div>
+            <div class="p-2 flex flex-col gap-0.5">
+              <span class="font-label text-on-surface-variant">ID</span>
+              <span id="sum-id" class="font-medium text-on-surface tabular-nums">—</span>
+            </div>
+            <div class="p-2 flex flex-col gap-0.5">
+              <span class="font-label text-on-surface-variant">Date / Time</span>
+              <span id="sum-datetime" class="font-medium text-on-surface tabular-nums">— / —</span>
+            </div>
+            <div class="p-2 flex flex-col gap-0.5">
+              <span class="font-label text-on-surface-variant">Blood Group</span>
+              <span id="sum-blood" class="font-medium text-on-surface">—</span>
+            </div>
+            <div class="p-2 flex flex-col gap-0.5">
+              <span class="font-label text-on-surface-variant">Patient Name</span>
+              <span id="sum-patient" class="font-medium text-on-surface">—</span>
+            </div>
+            <div class="p-2 flex flex-col gap-0.5">
+              <span class="font-label text-on-surface-variant">Age / Sex</span>
+              <span id="sum-agesex" class="font-medium text-on-surface tabular-nums">— / —</span>
+            </div>
+            <div class="p-2 flex flex-col gap-0.5">
+              <span class="font-label text-on-surface-variant">Occupation</span>
+              <span id="sum-occupation" class="font-medium text-on-surface">—</span>
+            </div>
+            <div class="p-2 flex flex-col gap-0.5">
+              <span class="font-label text-on-surface-variant">Place</span>
+              <span id="sum-place" class="font-medium text-on-surface">—</span>
+            </div>
+            <div class="col-span-2 p-2 flex flex-col gap-0.5">
+              <span class="font-label text-on-surface-variant">Source / Reliability</span>
+              <span id="sum-source" class="font-medium text-on-surface">— / —</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- 1. Chief Complaint (CC) -->
+        <section class="rounded border border-outline-variant overflow-hidden">
+          <div class="bg-primary-container/80 text-on-primary-container px-2.5 py-1.5 font-label text-label-sm border-b border-outline-variant">
+            1. Chief Complaint (CC)
+          </div>
+          <p id="sum-cc" class="p-2.5 text-[11px] leading-relaxed text-on-surface">—</p>
+        </section>
+
+        <!-- 2. History of Present Illness (HPI) -->
+        <section class="rounded border border-outline-variant overflow-hidden">
+          <div class="bg-secondary-container/80 text-on-secondary-container px-2.5 py-1.5 font-label text-label-sm border-b border-outline-variant">
+            2. History of Present Illness (HPI)
+          </div>
+          <p id="sum-hpi" class="p-2.5 text-[11px] leading-relaxed text-on-surface">—</p>
+        </section>
+
+        <!-- 3. Past Medical History (PMH) -->
+        <section class="rounded border border-outline-variant overflow-hidden">
+          <div class="bg-primary-container/80 text-on-primary-container px-2.5 py-1.5 font-label text-label-sm border-b border-outline-variant">
+            3. Past Medical History (PMH)
+          </div>
+          <div class="p-2.5 flex flex-col gap-2 text-[11px]">
+            <div id="sum-pmh-grid" class="grid grid-cols-3 gap-1.5">
+              <div class="flex items-center gap-1"><span class="w-3 h-3 border border-outline rounded-sm inline-block shrink-0"></span><span>Hypertension</span></div>
+              <div class="flex items-center gap-1"><span class="w-3 h-3 border border-outline rounded-sm inline-block shrink-0"></span><span>Diabetes</span></div>
+              <div class="flex items-center gap-1"><span class="w-3 h-3 border border-outline rounded-sm inline-block shrink-0"></span><span>CAD / CHF</span></div>
+              <div class="flex items-center gap-1"><span class="w-3 h-3 border border-outline rounded-sm inline-block shrink-0"></span><span>Asthma/COPD</span></div>
+              <div class="flex items-center gap-1"><span class="w-3 h-3 border border-outline rounded-sm inline-block shrink-0"></span><span>CKD</span></div>
+              <div class="flex items-center gap-1"><span class="w-3 h-3 border border-outline rounded-sm inline-block shrink-0"></span><span>Liver Dis.</span></div>
+              <div class="flex items-center gap-1"><span class="w-3 h-3 border border-outline rounded-sm inline-block shrink-0"></span><span>Stroke/TIA</span></div>
+              <div class="flex items-center gap-1"><span class="w-3 h-3 border border-outline rounded-sm inline-block shrink-0"></span><span>Cancer</span></div>
+              <div class="flex items-center gap-1"><span class="w-3 h-3 border border-outline rounded-sm inline-block shrink-0"></span><span>Thyroid Dis.</span></div>
+            </div>
+            <div class="pt-1 border-t border-outline-variant/60">
+              <span class="font-label text-on-surface-variant">Other: </span>
+              <span id="sum-pmh-other" class="text-on-surface">—</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- 4. Past Surgical History (PSH) -->
+        <section class="rounded border border-outline-variant overflow-hidden">
+          <div class="bg-secondary-container/80 text-on-secondary-container px-2.5 py-1.5 font-label text-label-sm border-b border-outline-variant">
+            4. Past Surgical History (PSH)
+          </div>
+          <div id="sum-psh" class="p-2.5 text-[11px] leading-relaxed text-on-surface flex flex-col gap-1">
+            <div><span class="font-label text-on-surface-variant">Procedure:</span> — • <span class="font-label text-on-surface-variant">Year:</span> —</div>
+            <div><span class="font-label text-on-surface-variant">Notes:</span> —</div>
+          </div>
+        </section>
+
+        <!-- 5. Medications -->
+        <section class="rounded border border-outline-variant overflow-hidden">
+          <div class="bg-primary-container/80 text-on-primary-container px-2.5 py-1.5 font-label text-label-sm border-b border-outline-variant">
+            5. Medications (Dose, Route, Freq)
+          </div>
+          <div id="sum-meds" class="p-2.5 text-[11px] leading-relaxed text-on-surface">
+            <span>Medication: — • Dose: — • Route: — • Freq: —</span>
+          </div>
+        </section>
+
+        <!-- 6. Allergies & Intolerances -->
+        <section class="rounded border border-outline-variant overflow-hidden">
+          <div class="bg-secondary-container/80 text-on-secondary-container px-2.5 py-1.5 font-label text-label-sm border-b border-outline-variant">
+            6. Allergies &amp; Intolerances
+          </div>
+          <div id="sum-allergies" class="p-2.5 text-[11px] leading-relaxed text-on-surface flex flex-col gap-1">
+            <div><span class="font-label text-on-surface-variant">Allergen:</span> —</div>
+            <div><span class="font-label text-on-surface-variant">Reaction:</span> —</div>
+          </div>
+        </section>
+
+        <!-- 7. Family History (FH) -->
+        <section class="rounded border border-outline-variant overflow-hidden">
+          <div class="bg-primary-container/80 text-on-primary-container px-2.5 py-1.5 font-label text-label-sm border-b border-outline-variant">
+            7. Family History (FH)
+          </div>
+          <div class="grid grid-cols-2 divide-x divide-y divide-outline-variant text-[11px]">
+            <div class="p-2"><span class="font-label text-on-surface-variant block">Mother</span><span id="sum-fh-mother">—</span></div>
+            <div class="p-2"><span class="font-label text-on-surface-variant block">Father</span><span id="sum-fh-father">—</span></div>
+            <div class="p-2"><span class="font-label text-on-surface-variant block">Siblings</span><span id="sum-fh-siblings">—</span></div>
+            <div class="p-2"><span class="font-label text-on-surface-variant block">Notable</span><span id="sum-fh-notable">—</span></div>
+          </div>
+        </section>
+
+        <!-- 8. Social History (SH) -->
+        <section class="rounded border border-outline-variant overflow-hidden">
+          <div class="bg-secondary-container/80 text-on-secondary-container px-2.5 py-1.5 font-label text-label-sm border-b border-outline-variant">
+            8. Social History (SH)
+          </div>
+          <div class="grid grid-cols-2 divide-x divide-y divide-outline-variant text-[11px]">
+            <div class="p-2"><span class="font-label text-on-surface-variant block">Tobacco</span><span id="sum-sh-tobacco">—</span></div>
+            <div class="p-2"><span class="font-label text-on-surface-variant block">Alcohol</span><span id="sum-sh-alcohol">—</span></div>
+            <div class="p-2"><span class="font-label text-on-surface-variant block">Illicit Drugs</span><span id="sum-sh-drugs">—</span></div>
+            <div class="p-2"><span class="font-label text-on-surface-variant block">Occup/Home</span><span id="sum-sh-occup">—</span></div>
+          </div>
+        </section>
+
+        <!-- 9. Review of Systems (ROS) -->
+        <section class="rounded border border-outline-variant overflow-hidden">
+          <div class="bg-primary-container/80 text-on-primary-container px-2.5 py-1.5 font-label text-label-sm border-b border-outline-variant">
+            9. Review of Systems (ROS)
+          </div>
+          <div class="p-2.5 flex flex-col gap-2 text-[11px]">
+            <div id="sum-ros-list" class="grid grid-cols-2 gap-1.5">
+              <div><span class="font-label text-secondary">General:</span> —</div>
+              <div><span class="font-label text-primary">HEENT:</span> —</div>
+              <div><span class="font-label text-secondary">Cardiovasc:</span> —</div>
+              <div><span class="font-label text-primary">Respiratory:</span> —</div>
+              <div><span class="font-label text-secondary">Gastrointest:</span> —</div>
+              <div><span class="font-label text-primary">Genitourinary:</span> —</div>
+              <div><span class="font-label text-secondary">Musculoskel:</span> —</div>
+              <div><span class="font-label text-primary">Neurological:</span> —</div>
+              <div><span class="font-label text-secondary">Psychiatric:</span> —</div>
+              <div><span class="font-label text-primary">Skin/Heme:</span> —</div>
+            </div>
+            <div class="pt-1 border-t border-outline-variant/60">
+              <span class="font-label text-on-surface-variant">ROS Notes: </span>
+              <span id="sum-ros-notes" class="text-on-surface">—</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- System & Developer Attribution Footer -->
+        <footer class="pt-3 border-t border-outline-variant flex flex-col gap-1.5 text-[10px] leading-snug text-on-surface-variant">
+          <p class="font-medium text-on-surface">
+            Adult Clinic Digital Assessment System — Built for University of Raparin, College of Nursing
+          </p>
+          <p>
+            Developed by AB Iman • Software Engineering Student, College of Engineering
+          </p>
+          <p class="italic text-primary">
+            &#34;Built with faith, crafted with precision, in service of healing.&#34;
+          </p>
+        </footer>
+      </article>
+
+    </div>
+
+    <!-- Bottom Action Bar -->
+    <footer class="no-print z-20 bg-surface-container-lowest/85 backdrop-blur-xl border-t border-outline-variant/80 px-page-margin pt-gutter-md pb-gutter-lg">
+      <div class="grid grid-cols-[auto_1fr] gap-gutter-md">
+        <button id="back-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-1 bg-surface-container-low text-on-surface border border-outline-variant font-label px-5 py-3.5 rounded-md hover:bg-surface-container active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clinical-teal transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-lg">← Edit</span>
+        </button>
+
+        <button id="download-pdf-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary font-label px-6 py-3.5 rounded-md shadow-[0_6px_20px_rgba(0,106,97,0.22)] hover:bg-on-primary-container active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clinical-teal focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">picture_as_pdf</span>
+          <span data-design-text-token="label-lg">Download PDF</span>
+        </button>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      function valOrDash(v) {
+        return v && String(v).trim() ? String(v).trim() : '—';
+      }
+
+      var draft = {};
+      try {
+        draft = JSON.parse(localStorage.getItem('surgical_draft') || '{}');
+      } catch (err) {
+        draft = {};
+      }
+
+      var s1 = draft.step1 || {};
+      var setText = function (id, txt) {
+        var el = document.getElementById(id);
+        if (el) el.textContent = txt;
+      };
+
+      setText('sum-student', valOrDash(s1.student));
+      setText('sum-examiner', valOrDash(s1.examiner));
+      setText('sum-rotation', valOrDash(s1.rotation));
+      setText('sum-ward', valOrDash(s1.ward));
+      setText('sum-mrn', valOrDash(s1.mrn));
+      setText('sum-id', valOrDash(s1.patientId));
+      setText('sum-datetime', valOrDash(s1.caseDate) + ' / ' + valOrDash(s1.caseTime));
+      setText('sum-blood', valOrDash(s1.bloodGroup));
+      setText('sum-patient', valOrDash(s1.patientName));
+      setText('sum-agesex', valOrDash(s1.age) + ' / ' + valOrDash(s1.sex));
+      setText('sum-occupation', valOrDash(s1.occupation));
+      setText('sum-place', valOrDash(s1.place));
+
+      var sourceStr = valOrDash(s1.source);
+      if (s1.source === 'Secondary (Other)' && s1.secondarySourceDetail) {
+        sourceStr += ' (' + s1.secondarySourceDetail + ')';
+      }
+      setText('sum-source', sourceStr + ' / ' + valOrDash(s1.reliability));
+      setText('sum-cc', valOrDash(s1.cc));
+      setText('sum-hpi', valOrDash(s1.hpi));
+
+      var pdfBtn = document.getElementById('download-pdf-btn');
+      if (pdfBtn) {
+        pdfBtn.addEventListener('click', function () {
+          var reportEl = document.getElementById('surgical-pdf-report');
+          var pName = (s1.patientName || 'Patient').trim().replace(/\s+/g, '_');
+          var dStr = (s1.caseDate || '2026-12-07');
+          var fileName = 'SurgicalClinic_' + pName + '_' + dStr + '.pdf';
+          if (typeof html2pdf !== 'undefined' && reportEl) {
+            html2pdf().set({
+              margin: 10,
+              filename: fileName,
+              image: { type: 'jpeg', quality: 0.98 },
+              html2canvas: { scale: 2 },
+              jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' }
+            }).from(reportEl).save();
+          }
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
