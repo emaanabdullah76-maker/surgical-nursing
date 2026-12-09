@@ -8,6 +8,7 @@ import {
   Loader2,
   Printer,
 } from 'lucide-react';
+import { DEVELOPER_FB_URL } from '../../config';
 import { useLanguage } from '../../context/LanguageContext';
 import { useSurgical } from '../../context/SurgicalContext';
 import {
@@ -988,7 +989,23 @@ export const SurgicalSummaryPdf: React.FC<SurgicalSummaryPdfProps> = ({
               {t.pdf.attributionDev}
             </p>
 
-            {/* Line 3 (Italic, muted slate): Motto */}
+            {/* Line 3: Facebook — Ab Emaan */}
+            <p
+              style={{ color: '#006A5B', textAlign: 'center' }}
+              className="block text-[10px] font-semibold leading-relaxed tracking-wide text-center"
+            >
+              <a
+                href={DEVELOPER_FB_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{ color: '#006A5B', textDecoration: 'none' }}
+                className="hover:underline"
+              >
+                {t.pdf.attributionFb}
+              </a>
+            </p>
+
+            {/* Line 4 (Italic, muted slate): Motto */}
             <p
               style={{ color: '#64748B', textAlign: 'center' }}
               className="block text-[9.5px] italic leading-relaxed text-center"

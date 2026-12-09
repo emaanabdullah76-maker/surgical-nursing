@@ -4,6 +4,7 @@ export interface SurgicalTranslationSet {
   nav: {
     brand: string;
     home: string;
+    mainPortalHome: string;
     surgicalRotation: string;
     medicalRotation: string;
     startSurgical: string;
@@ -211,6 +212,7 @@ export interface SurgicalTranslationSet {
     rosNotesPrefix: string;
     attributionOrg: string;
     attributionDev: string;
+    attributionFb: string;
     attributionMotto: string;
     editBtn: string;
     printBtn: string;
@@ -224,6 +226,7 @@ export const SURGICAL_TRANSLATIONS: Record<AppLanguage, SurgicalTranslationSet> 
     nav: {
       brand: 'University of Raparin — College of Nursing',
       home: 'Home',
+      mainPortalHome: '← Home',
       surgicalRotation: 'Surgical Rotation',
       medicalRotation: 'Medical Rotation',
       startSurgical: 'Start Surgical',
@@ -512,6 +515,7 @@ export const SURGICAL_TRANSLATIONS: Record<AppLanguage, SurgicalTranslationSet> 
       attributionOrg:
         'Adult Clinic Digital Assessment System — Built for University of Raparin, College of Nursing',
       attributionDev: 'Developed by AB EMAAN • Software Engineering Student, College of Engineering',
+      attributionFb: 'Facebook: Ab Emaan',
       attributionMotto: '“Built with faith, crafted with precision, in service of healing.”',
       editBtn: 'Edit',
       printBtn: 'Print',
@@ -523,6 +527,7 @@ export const SURGICAL_TRANSLATIONS: Record<AppLanguage, SurgicalTranslationSet> 
     nav: {
       brand: 'زانکۆی ڕاپەڕین — کۆلێژی پەرستاری',
       home: 'سەرەکی',
+      mainPortalHome: '← سەرەکی',
       surgicalRotation: 'بەشی نەشتەرگەری',
       medicalRotation: 'بەشی هەناوی',
       startSurgical: 'نەشتەرگەری',
@@ -811,6 +816,7 @@ export const SURGICAL_TRANSLATIONS: Record<AppLanguage, SurgicalTranslationSet> 
       attributionOrg:
         'سیستەمی هەڵسەنگاندنی کلینیکی گەورەکان — دروستکراوە بۆ زانکۆی ڕاپەڕین، کۆلێژی پەرستاری',
       attributionDev: 'پەرەپێدراوە لەلایەن AB EMAAN • قوتابی ئەندازیاری نەرمامێر، کۆلێژی ئەندازیاری',
+      attributionFb: 'فەیسبووک: Ab Emaan',
       attributionMotto: '“بە باوەڕ و وردەکارییەوە دروستکراوە بۆ خزمەتکردنی چاکبوونەوە.”',
       editBtn: 'دەستکاریکردن',
       printBtn: 'چاپکردن',

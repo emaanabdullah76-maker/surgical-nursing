@@ -1,6 +1,6 @@
 import React from 'react';
-import { ExternalLink, GraduationCap, RotateCcw } from 'lucide-react';
-import { MEDICAL_APP_URL, PEDIATRIC_APP_URL } from '../config';
+import { ExternalLink, GraduationCap } from 'lucide-react';
+import { MAIN_PORTAL_URL, MEDICAL_APP_URL, PEDIATRIC_APP_URL } from '../config';
 import { useLanguage } from '../context/LanguageContext';
 import type { RotationType } from '../types/clinical';
 
@@ -79,8 +79,20 @@ export const TopNavHeader: React.FC<TopNavHeaderProps> = ({
           </a>
         </nav>
 
-        {/* Zone 3: Compact EN | کوردی toggle + 1 primary contextual action */}
-        <div className="flex items-center gap-2 shrink-0">
+        {/* Zone 3: Compact "← Home" portal back button + EN | کوردی toggle */}
+        <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
+          <a
+            id="portal-home-back-btn"
+            href={MAIN_PORTAL_URL}
+            onClick={(e) => {
+              e.preventDefault();
+              window.location.href = MAIN_PORTAL_URL;
+            }}
+            className="inline-flex items-center justify-center px-2.5 py-1 rounded-full text-[11px] sm:text-xs font-semibold bg-[#E6F4F1] text-[#006A5B] border border-[#006A5B]/20 hover:bg-[#006A5B] hover:text-white transition-colors duration-150 shrink-0 whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#006A5B]"
+          >
+            <span>{t.nav.mainPortalHome}</span>
+          </a>
+
           <div
             role="group"
             aria-label={t.nav.toggleAriaLabel}
@@ -114,17 +126,6 @@ export const TopNavHeader: React.FC<TopNavHeaderProps> = ({
               کوردی
             </button>
           </div>
-
-          {activeRotation !== 'home' && (
-            <button
-              type="button"
-              onClick={onResetCurrent}
-              className="inline-flex items-center gap-1.5 px-2.5 sm:px-3.5 py-1.5 sm:py-2 text-xs sm:text-sm font-semibold text-[#006A5B] bg-[#E6F4F1] border border-[#006A5B]/25 rounded-[14px] hover:bg-[#E6F4F1]/80 transition-colors duration-150 whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#006A5B]"
-            >
-              <RotateCcw className="w-3.5 h-3.5" aria-hidden="true" />
-              <span>{t.nav.newPatient}</span>
-            </button>
-          )}
         </div>
       </div>
     </header>
