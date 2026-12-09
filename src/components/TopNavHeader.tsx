@@ -1,6 +1,6 @@
 import React from 'react';
-import { ExternalLink, RotateCcw } from 'lucide-react';
-import { MEDICAL_APP_URL } from '../config';
+import { ExternalLink, GraduationCap, RotateCcw } from 'lucide-react';
+import { MEDICAL_APP_URL, PEDIATRIC_APP_URL } from '../config';
 import { useLanguage } from '../context/LanguageContext';
 import type { RotationType } from '../types/clinical';
 
@@ -26,15 +26,16 @@ export const TopNavHeader: React.FC<TopNavHeaderProps> = ({
         <button
           type="button"
           onClick={onNavigateHome}
-          className="font-display text-base sm:text-xl font-bold tracking-tight text-[#0F172A] hover:text-[#006A5B] transition-colors duration-150 whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#006A5B] rounded-sm"
+          className="font-display text-xs sm:text-sm md:text-base font-bold tracking-tight text-[#0F172A] hover:text-[#006A5B] transition-colors duration-150 whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#006A5B] rounded-sm flex items-center gap-1.5 sm:gap-2"
         >
-          {t.nav.brand}
+          <GraduationCap className="w-4 h-4 sm:w-5 sm:h-5 text-[#006A5B] shrink-0" aria-hidden="true" />
+          <span className="truncate max-w-[190px] sm:max-w-none">{t.nav.brand}</span>
         </button>
 
         {/* Zone 2: Concise single-line navigation links */}
         <nav
           aria-label={t.nav.navAriaLabel}
-          className="hidden md:flex items-center gap-6 text-sm font-medium text-[#64748B]"
+          className="hidden lg:flex items-center gap-5 text-sm font-medium text-[#64748B]"
         >
           <button
             type="button"
@@ -65,6 +66,15 @@ export const TopNavHeader: React.FC<TopNavHeaderProps> = ({
             className="inline-flex items-center gap-1 whitespace-nowrap shrink-0 py-1 border-b-2 border-transparent hover:text-[#006A5B] transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#006A5B]"
           >
             <span>{t.nav.medicalRotation}</span>
+            <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
+          </a>
+          <a
+            href={PEDIATRIC_APP_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1 whitespace-nowrap shrink-0 py-1 border-b-2 border-transparent hover:text-[#006A5B] transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#006A5B]"
+          >
+            <span>{t.home.pediatricTitle}</span>
             <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
           </a>
         </nav>

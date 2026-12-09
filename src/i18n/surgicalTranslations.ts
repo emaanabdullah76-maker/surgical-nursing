@@ -17,16 +17,29 @@ export interface SurgicalTranslationSet {
     portalSubtitle: string;
     title: string;
     subtitle: string;
+    stage2Section: string;
+    stage2Badge: string;
+    stage3Section: string;
+    stage3Badge: string;
     surgicalTitle: string;
     surgicalDesc: string;
     surgicalMeta: string;
     medicalTitle: string;
     medicalDesc: string;
     medicalMeta: string;
+    pediatricTitle: string;
+    pediatricDesc: string;
+    pediatricMeta: string;
     savedDraft: string;
     clear: string;
     resume: string;
     footer: string;
+    devContact: string;
+    devModalTitle: string;
+    devName: string;
+    devRole: string;
+    devFbLabel: string;
+    close: string;
   };
   dialogs: {
     resetTitle: string;
@@ -209,7 +222,7 @@ export interface SurgicalTranslationSet {
 export const SURGICAL_TRANSLATIONS: Record<AppLanguage, SurgicalTranslationSet> = {
   en: {
     nav: {
-      brand: 'Adult Clinic',
+      brand: 'University of Raparin — College of Nursing',
       home: 'Home',
       surgicalRotation: 'Surgical Rotation',
       medicalRotation: 'Medical Rotation',
@@ -219,21 +232,35 @@ export const SURGICAL_TRANSLATIONS: Record<AppLanguage, SurgicalTranslationSet> 
       toggleAriaLabel: 'Switch language',
     },
     home: {
-      universityHeader: 'University of Raparin — College of Nursing | Adult Clinic',
+      universityHeader: 'University of Raparin — College of Nursing',
       emblemAria: 'University of Raparin — College of Nursing Emblem',
-      portalSubtitle: '2nd Stage Nursing Clinical Portal',
-      title: 'Adult Clinic Assessment',
-      subtitle: '2nd Stage Nursing · Select your clinical rotation to begin',
+      portalSubtitle: 'Clinical Assessment Portal · Stage 2 & Stage 3',
+      title: 'Clinical Assessment Portal',
+      subtitle: 'Select your stage and clinical rotation to begin',
+      stage2Section: '2nd Stage · Adult Clinic',
+      stage2Badge: 'Stage 2',
+      stage3Section: '3rd Stage · Pediatric Clinic',
+      stage3Badge: 'Stage 3',
       surgicalTitle: 'Surgical Rotation',
       surgicalDesc: '3-Step Surgical Clinical History, PSH & ROS',
       surgicalMeta: '3 Steps · History, PSH & Printable PDF',
       medicalTitle: 'Medical Rotation',
       medicalDesc: '9-Step Medical History, GCS, NEWS2 & Care Plan',
       medicalMeta: '9 Steps · Opens Medical Portal',
+      pediatricTitle: 'Pediatric Nursing Clinic',
+      pediatricDesc:
+        '7-Step Pediatric History, Immunization, Milestones & Printable PDF',
+      pediatricMeta: '7 Steps · Opens Pediatric Clinic',
       savedDraft: 'Saved draft',
       clear: 'Clear',
       resume: 'Resume',
-      footer: 'Developed by AB EMAAN · College of Engineering',
+      footer: 'Developed by Ab Emaan · College of Engineering',
+      devContact: 'Developer Contact',
+      devModalTitle: 'Developer Info',
+      devName: 'Ab Emaan',
+      devRole: 'Software Engineering Student • College of Engineering',
+      devFbLabel: 'Facebook — Ab Emaan',
+      close: 'Close',
     },
     dialogs: {
       resetTitle: 'Start New Surgical Patient?',
@@ -494,7 +521,7 @@ export const SURGICAL_TRANSLATIONS: Record<AppLanguage, SurgicalTranslationSet> 
   },
   ku: {
     nav: {
-      brand: 'کلینیکی گەورەکان',
+      brand: 'زانکۆی ڕاپەڕین — کۆلێژی پەرستاری',
       home: 'سەرەکی',
       surgicalRotation: 'بەشی نەشتەرگەری',
       medicalRotation: 'بەشی هەناوی',
@@ -504,21 +531,35 @@ export const SURGICAL_TRANSLATIONS: Record<AppLanguage, SurgicalTranslationSet> 
       toggleAriaLabel: 'گۆڕینی زمان',
     },
     home: {
-      universityHeader: 'زانکۆی ڕاپەڕین — کۆلێژی پەرستاری | کلینیکی گەورەکان',
+      universityHeader: 'زانکۆی ڕاپەڕین — کۆلێژی پەرستاری',
       emblemAria: 'هێمای کۆلێژی پەرستاری — زانکۆی ڕاپەڕین',
-      portalSubtitle: 'دەروازەی کلینیکی قۆناغی دووەمی پەرستاری',
-      title: 'کلینیکی گەورەکان',
-      subtitle: 'قۆناغی دووەمی پەرستاری · بەشی کلینیکی هەڵبژێرە بۆ دەستپێکردن',
+      portalSubtitle: 'پۆرتاڵی هەڵسەنگاندنی کلینیکی · قۆناغی دووەم و سێیەم',
+      title: 'پۆرتاڵی هەڵسەنگاندنی کلینیکی',
+      subtitle: 'قۆناغ و بەشی کلینیکی خۆت هەڵبژێرە بۆ دەستپێکردن',
+      stage2Section: 'قۆناغی دووەم · کلینیکی گەورەکان',
+      stage2Badge: 'قۆناغی ٢',
+      stage3Section: 'قۆناغی سێیەم · کلینیکی منداڵان',
+      stage3Badge: 'قۆناغی ٣',
       surgicalTitle: 'بەشی نەشتەرگەری',
       surgicalDesc: 'مێژووی نەخۆشی نەشتەرگەری، PSH و پشکنینی کۆئەندامەکان لە ٣ هەنگاودا',
       surgicalMeta: '٣ هەنگاو · مێژووی کلینیکی و ڕاپۆرتی PDF',
       medicalTitle: 'بەشی هەناوی',
       medicalDesc: 'مێژووی هەناوی لە ٩ هەنگاودا، GCS، NEWS2 و پلانی چاودێری',
       medicalMeta: '٩ هەنگاو · کردنەوەی دەروازەی هەناوی',
+      pediatricTitle: 'کلینیکی پەرستاری منداڵان',
+      pediatricDesc:
+        'مێژووی پەرستاری منداڵان لە ٧ هەنگاودا، کوتان، قۆناغەکانی گەشە و ڕاپۆرتی PDF',
+      pediatricMeta: '٧ هەنگاو · کردنەوەی کلینیکی منداڵان',
       savedDraft: 'ڕەشنووسی پاشەکەوتکراو',
       clear: 'سڕینەوە',
       resume: 'بەردەوامبوون',
-      footer: 'پەرەپێدراوە لەلایەن AB EMAAN · کۆلێژی ئەندازیاری',
+      footer: 'پەرەپێدراوە لەلایەن Ab Emaan · کۆلێژی ئەندازیاری',
+      devContact: 'پەیوەندی بە گەشەپێدەر',
+      devModalTitle: 'زانیاری گەشەپێدەر',
+      devName: 'Ab Emaan',
+      devRole: 'قوتابی ئەندازیاری نەرمامێر • کۆلێژی ئەندازیاری',
+      devFbLabel: 'فەیسبووک — Ab Emaan',
+      close: 'داخستن',
     },
     dialogs: {
       resetTitle: 'دەستپێکردن بۆ نەخۆشێکی نوێ؟',
