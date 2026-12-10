@@ -49,7 +49,7 @@ function AppContent() {
   return (
     <div
       dir={isRtl ? 'rtl' : 'ltr'}
-      className={`min-h-screen bg-[#F4F7F9] text-[#0F172A] flex flex-col ${
+      className={`min-h-screen w-full medical-bg-pattern text-[#0F172A] flex flex-col ${
         isRtl ? "font-['Noto_Sans_Arabic',sans-serif]" : ''
       }`}
     >
@@ -135,14 +135,14 @@ function AppContent() {
           role="dialog"
           aria-modal="true"
           aria-labelledby="header-reset-dialog-title"
-          className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#0F172A]/40 backdrop-blur-xs"
+          className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#0F172A]/40 backdrop-blur-xs portal-transition"
         >
           <div className="w-full max-w-sm bg-white rounded-[20px] p-5 shadow-[0_8px_30px_rgba(0,0,0,0.08)] border border-[#E2E8F0] flex flex-col gap-4">
             <div className="flex flex-col gap-1">
               <h2 id="header-reset-dialog-title" className="font-display text-base font-bold text-[#0F172A]">
                 {t.dialogs.resetTitle}
               </h2>
-              <p className="text-sm text-[#64748B]">
+              <p className="text-sm text-[#475569]">
                 {t.dialogs.resetDescription}
               </p>
             </div>
@@ -150,7 +150,7 @@ function AppContent() {
               <button
                 type="button"
                 onClick={() => setConfirmHeaderReset(false)}
-                className="min-h-[42px] px-4 py-2 rounded-[14px] border border-[#E2E8F0] bg-white text-[#0F172A] text-sm font-semibold hover:bg-[#F8FAFC] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#006A5B]"
+                className="min-h-[42px] px-4 py-2 rounded-[14px] border border-[#E2E8F0] bg-white text-[#0F172A] text-sm font-semibold hover:bg-[#F8FAFC] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0369A1]"
               >
                 {t.dialogs.cancel}
               </button>

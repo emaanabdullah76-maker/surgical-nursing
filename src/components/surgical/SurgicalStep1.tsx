@@ -59,19 +59,19 @@ export const SurgicalStep1: React.FC<SurgicalStep1Props> = ({
   };
 
   return (
-    <div className="min-h-[calc(100vh-3.5rem)] w-full max-w-4xl mx-auto flex flex-col justify-between">
+    <div className="min-h-[calc(100vh-3.5rem)] portal-transition w-full max-w-4xl mx-auto flex flex-col justify-between">
       <div className="flex flex-col gap-3.5 px-4 pt-4 pb-6">
         {/* 1. Top Progress Bar + New Patient Button */}
         <header className="flex flex-col gap-1.5">
           <div className="flex items-center justify-between gap-2">
-            <span className="text-[13px] font-semibold text-[#006A5B] tabular-nums">
+            <span className="text-[13px] font-semibold text-[#0369A1] tabular-nums">
               {t.step1.progressText}
             </span>
             <button
               id="new-patient-btn"
               type="button"
               onClick={() => setConfirmResetOpen(true)}
-              className="inline-flex items-center gap-1 px-3 py-1.5 rounded-[14px] bg-white border border-[#E2E8F0] text-[#006A5B] text-xs font-semibold shadow-sm hover:bg-[#E6F4F1] active:scale-[0.98] transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#006A5B] shrink-0"
+              className="inline-flex items-center gap-1 px-3 py-1.5 rounded-[14px] bg-white border border-[#E2E8F0] text-[#0369A1] text-xs font-semibold shadow-sm hover:bg-[#E0F2FE] active:scale-[0.98] transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0369A1] shrink-0"
             >
               <RotateCcw className="w-3.5 h-3.5" aria-hidden="true" />
               <span>{t.step1.newPatientBtn}</span>
@@ -86,7 +86,7 @@ export const SurgicalStep1: React.FC<SurgicalStep1Props> = ({
               aria-label={t.step1.progressAria}
               className="flex-1 h-1.5 bg-[#E2E8F0] rounded-full overflow-hidden"
             >
-              <div className="h-full w-1/3 bg-[#006A5B] rounded-full transition-all duration-200" />
+              <div className="h-full w-1/3 bg-[#0369A1] rounded-full transition-all duration-200" />
             </div>
             <span className="text-xs font-semibold text-[#64748B] tabular-nums shrink-0">
               33%
@@ -103,11 +103,11 @@ export const SurgicalStep1: React.FC<SurgicalStep1Props> = ({
           {/* 2. Card 1: Clinical Header & Patient Info */}
           <section
             aria-labelledby="patient-info-title"
-            className="lg:col-span-7 bg-white rounded-[20px] p-4 sm:p-5 shadow-[0_8px_30px_rgba(0,0,0,0.05)] border border-[#E2E8F0] flex flex-col gap-3.5"
+            className="lg:col-span-7 bg-white rounded-[20px] p-4 sm:p-5 shadow-[0_8px_24px_-4px_rgba(15,23,42,0.06)] border border-[#E2E8F0] flex flex-col gap-3.5"
           >
             <div className="flex items-center gap-2.5 pb-2.5 border-b border-[#E2E8F0]">
               <span
-                className="w-8 h-8 rounded-full bg-[#E6F4F1] text-[#006A5B] flex items-center justify-center shrink-0"
+                className="w-8 h-8 rounded-full bg-[#E0F2FE] text-[#0369A1] flex items-center justify-center shrink-0"
                 aria-hidden="true"
               >
                 <UserCheck className="w-4 h-4" />
@@ -144,7 +144,7 @@ export const SurgicalStep1: React.FC<SurgicalStep1Props> = ({
                   className={`w-full min-h-[40px] bg-[#F8FAFC] text-[#0F172A] placeholder:text-[#64748B] text-[13px] px-3 py-2 rounded-[14px] border focus:bg-white focus:ring-2 focus:outline-none transition-colors ${
                     showStudentError
                       ? 'border-[#EF4444] focus:border-[#EF4444] focus:ring-[#EF4444]/20'
-                      : 'border-[#E2E8F0] focus:border-[#006A5B] focus:ring-[#006A5B]/20'
+                      : 'border-[#E2E8F0] focus:border-[#0369A1] focus:ring-[#0369A1]/20'
                   }`}
                 />
               </label>
@@ -158,7 +158,7 @@ export const SurgicalStep1: React.FC<SurgicalStep1Props> = ({
                   value={s1.examiner}
                   onChange={(e) => updateStep1({ examiner: e.target.value })}
                   placeholder={t.step1.examinerPlaceholder}
-                  className="w-full min-h-[40px] bg-[#F8FAFC] text-[#0F172A] placeholder:text-[#64748B] text-[13px] px-3 py-2 rounded-[14px] border border-[#E2E8F0] focus:bg-white focus:border-[#006A5B] focus:ring-2 focus:ring-[#006A5B]/20 focus:outline-none transition-colors"
+                  className="w-full min-h-[40px] bg-[#F8FAFC] text-[#0F172A] placeholder:text-[#64748B] text-[13px] px-3 py-2 rounded-[14px] border border-[#E2E8F0] focus:bg-white focus:border-[#0369A1] focus:ring-2 focus:ring-[#0369A1]/20 focus:outline-none transition-colors"
                 />
               </label>
             </div>
@@ -185,7 +185,7 @@ export const SurgicalStep1: React.FC<SurgicalStep1Props> = ({
                   value={s1.rotation}
                   onChange={(e) => updateStep1({ rotation: e.target.value })}
                   placeholder={t.step1.rotationPlaceholder}
-                  className="w-full min-h-[40px] bg-[#F8FAFC] text-[#0F172A] placeholder:text-[#64748B] text-[13px] px-3 py-2 rounded-[14px] border border-[#E2E8F0] focus:bg-white focus:border-[#006A5B] focus:ring-2 focus:ring-[#006A5B]/20 focus:outline-none transition-colors"
+                  className="w-full min-h-[40px] bg-[#F8FAFC] text-[#0F172A] placeholder:text-[#64748B] text-[13px] px-3 py-2 rounded-[14px] border border-[#E2E8F0] focus:bg-white focus:border-[#0369A1] focus:ring-2 focus:ring-[#0369A1]/20 focus:outline-none transition-colors"
                 />
               </label>
 
@@ -198,7 +198,7 @@ export const SurgicalStep1: React.FC<SurgicalStep1Props> = ({
                   value={s1.ward}
                   onChange={(e) => updateStep1({ ward: e.target.value })}
                   placeholder={t.step1.wardPlaceholder}
-                  className="w-full min-h-[40px] bg-[#F8FAFC] text-[#0F172A] placeholder:text-[#64748B] text-[13px] px-3 py-2 rounded-[14px] border border-[#E2E8F0] focus:bg-white focus:border-[#006A5B] focus:ring-2 focus:ring-[#006A5B]/20 focus:outline-none transition-colors"
+                  className="w-full min-h-[40px] bg-[#F8FAFC] text-[#0F172A] placeholder:text-[#64748B] text-[13px] px-3 py-2 rounded-[14px] border border-[#E2E8F0] focus:bg-white focus:border-[#0369A1] focus:ring-2 focus:ring-[#0369A1]/20 focus:outline-none transition-colors"
                 />
               </label>
             </div>
@@ -213,7 +213,7 @@ export const SurgicalStep1: React.FC<SurgicalStep1Props> = ({
                 value={s1.patientName}
                 onChange={(e) => updateStep1({ patientName: e.target.value })}
                 placeholder={t.step1.patientNamePlaceholder}
-                className="w-full min-h-[42px] bg-[#F8FAFC] text-[#0F172A] placeholder:text-[#64748B] text-sm px-3.5 py-2 rounded-[14px] border border-[#E2E8F0] focus:bg-white focus:border-[#006A5B] focus:ring-2 focus:ring-[#006A5B]/20 focus:outline-none transition-colors"
+                className="w-full min-h-[42px] bg-[#F8FAFC] text-[#0F172A] placeholder:text-[#64748B] text-sm px-3.5 py-2 rounded-[14px] border border-[#E2E8F0] focus:bg-white focus:border-[#0369A1] focus:ring-2 focus:ring-[#0369A1]/20 focus:outline-none transition-colors"
               />
             </label>
 
@@ -221,7 +221,7 @@ export const SurgicalStep1: React.FC<SurgicalStep1Props> = ({
             <div className="grid grid-cols-1 sm:grid-cols-[1fr_148px] gap-2.5 items-start">
               <div className="flex flex-col gap-1 min-w-0">
                 <span className="text-xs font-semibold text-[#0F172A]">{t.step1.ageSex}</span>
-                <div className="flex items-center min-h-[42px] bg-[#F8FAFC] rounded-[14px] border border-[#E2E8F0] px-2.5 py-1.5 gap-2 focus-within:bg-white focus-within:border-[#006A5B] focus-within:ring-2 focus-within:ring-[#006A5B]/20">
+                <div className="flex items-center min-h-[42px] bg-[#F8FAFC] rounded-[14px] border border-[#E2E8F0] px-2.5 py-1.5 gap-2 focus-within:bg-white focus-within:border-[#0369A1] focus-within:ring-2 focus-within:ring-[#0369A1]/20">
                   <input
                     id="age-input"
                     name="age"
@@ -246,10 +246,10 @@ export const SurgicalStep1: React.FC<SurgicalStep1Props> = ({
                           role="radio"
                           aria-checked={active}
                           onClick={() => updateStep1({ sex: active ? '' : option })}
-                          className={`px-2 py-1.5 rounded-[10px] border text-[11px] font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#006A5B] ${
+                          className={`px-2 py-1.5 rounded-[10px] border text-[11px] font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0369A1] ${
                             active
-                              ? 'border-[#006A5B] bg-[#006A5B] text-white'
-                              : 'border-[#E2E8F0] bg-white text-[#0F172A] hover:bg-[#E6F4F1]/60'
+                              ? 'border-[#0369A1] bg-[#0369A1] text-white'
+                              : 'border-[#E2E8F0] bg-white text-[#0F172A] hover:bg-[#E0F2FE]/60'
                           }`}
                         >
                           {t.step1.sexOptions[option]}
@@ -268,7 +268,7 @@ export const SurgicalStep1: React.FC<SurgicalStep1Props> = ({
                   type="date"
                   value={s1.dob}
                   onChange={(e) => handleDobChange(e.target.value)}
-                  className="w-full min-h-[42px] bg-[#F8FAFC] text-[#0F172A] text-[13px] font-mono tabular-nums px-2.5 py-2 rounded-[14px] border border-[#E2E8F0] focus:bg-white focus:border-[#006A5B] focus:ring-2 focus:ring-[#006A5B]/20 focus:outline-none"
+                  className="w-full min-h-[42px] bg-[#F8FAFC] text-[#0F172A] text-[13px] font-mono tabular-nums px-2.5 py-2 rounded-[14px] border border-[#E2E8F0] focus:bg-white focus:border-[#0369A1] focus:ring-2 focus:ring-[#0369A1]/20 focus:outline-none"
                 />
               </label>
             </div>
@@ -284,7 +284,7 @@ export const SurgicalStep1: React.FC<SurgicalStep1Props> = ({
                   value={s1.occupation}
                   onChange={(e) => updateStep1({ occupation: e.target.value })}
                   placeholder={t.step1.occupationPlaceholder}
-                  className="w-full min-h-[40px] bg-[#F8FAFC] text-[#0F172A] placeholder:text-[#64748B] text-[13px] px-3 py-2 rounded-[14px] border border-[#E2E8F0] focus:bg-white focus:border-[#006A5B] focus:ring-2 focus:ring-[#006A5B]/20 focus:outline-none"
+                  className="w-full min-h-[40px] bg-[#F8FAFC] text-[#0F172A] placeholder:text-[#64748B] text-[13px] px-3 py-2 rounded-[14px] border border-[#E2E8F0] focus:bg-white focus:border-[#0369A1] focus:ring-2 focus:ring-[#0369A1]/20 focus:outline-none"
                 />
               </label>
 
@@ -297,7 +297,7 @@ export const SurgicalStep1: React.FC<SurgicalStep1Props> = ({
                   value={s1.place}
                   onChange={(e) => updateStep1({ place: e.target.value })}
                   placeholder={t.step1.placePlaceholder}
-                  className="w-full min-h-[40px] bg-[#F8FAFC] text-[#0F172A] placeholder:text-[#64748B] text-[13px] px-3 py-2 rounded-[14px] border border-[#E2E8F0] focus:bg-white focus:border-[#006A5B] focus:ring-2 focus:ring-[#006A5B]/20 focus:outline-none"
+                  className="w-full min-h-[40px] bg-[#F8FAFC] text-[#0F172A] placeholder:text-[#64748B] text-[13px] px-3 py-2 rounded-[14px] border border-[#E2E8F0] focus:bg-white focus:border-[#0369A1] focus:ring-2 focus:ring-[#0369A1]/20 focus:outline-none"
                 />
               </label>
             </div>
@@ -313,7 +313,7 @@ export const SurgicalStep1: React.FC<SurgicalStep1Props> = ({
                   value={s1.mrn}
                   onChange={(e) => updateStep1({ mrn: e.target.value })}
                   placeholder={t.step1.mrnPlaceholder}
-                  className="w-full min-h-[40px] bg-[#F8FAFC] text-[#0F172A] placeholder:text-[#64748B] text-[13px] font-mono tabular-nums px-3 py-2 rounded-[14px] border border-[#E2E8F0] focus:bg-white focus:border-[#006A5B] focus:ring-2 focus:ring-[#006A5B]/20 focus:outline-none"
+                  className="w-full min-h-[40px] bg-[#F8FAFC] text-[#0F172A] placeholder:text-[#64748B] text-[13px] font-mono tabular-nums px-3 py-2 rounded-[14px] border border-[#E2E8F0] focus:bg-white focus:border-[#0369A1] focus:ring-2 focus:ring-[#0369A1]/20 focus:outline-none"
                 />
               </label>
 
@@ -326,7 +326,7 @@ export const SurgicalStep1: React.FC<SurgicalStep1Props> = ({
                   value={s1.patientId}
                   onChange={(e) => updateStep1({ patientId: e.target.value })}
                   placeholder={t.step1.patientIdPlaceholder}
-                  className="w-full min-h-[40px] bg-[#F8FAFC] text-[#0F172A] placeholder:text-[#64748B] text-[13px] font-mono tabular-nums px-3 py-2 rounded-[14px] border border-[#E2E8F0] focus:bg-white focus:border-[#006A5B] focus:ring-2 focus:ring-[#006A5B]/20 focus:outline-none"
+                  className="w-full min-h-[40px] bg-[#F8FAFC] text-[#0F172A] placeholder:text-[#64748B] text-[13px] font-mono tabular-nums px-3 py-2 rounded-[14px] border border-[#E2E8F0] focus:bg-white focus:border-[#0369A1] focus:ring-2 focus:ring-[#0369A1]/20 focus:outline-none"
                 />
               </label>
             </div>
@@ -334,7 +334,7 @@ export const SurgicalStep1: React.FC<SurgicalStep1Props> = ({
             {/* Date / Time */}
             <div className="w-full flex flex-col gap-1">
               <span className="text-xs font-semibold text-[#0F172A]">{t.step1.dateTime}</span>
-              <div className="flex items-center min-h-[40px] bg-[#F8FAFC] rounded-[14px] border border-[#E2E8F0] focus-within:bg-white focus-within:border-[#006A5B] focus-within:ring-2 focus-within:ring-[#006A5B]/20 transition-colors">
+              <div className="flex items-center min-h-[40px] bg-[#F8FAFC] rounded-[14px] border border-[#E2E8F0] focus-within:bg-white focus-within:border-[#0369A1] focus-within:ring-2 focus-within:ring-[#0369A1]/20 transition-colors">
                 <input
                   id="date-input"
                   name="caseDate"
@@ -370,10 +370,10 @@ export const SurgicalStep1: React.FC<SurgicalStep1Props> = ({
                       role="radio"
                       aria-checked={active}
                       onClick={() => updateStep1({ bloodGroup: active ? '' : bg })}
-                      className={`min-h-[38px] py-1.5 rounded-[14px] border text-xs font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#006A5B] ${
+                      className={`min-h-[38px] py-1.5 rounded-[14px] border text-xs font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0369A1] ${
                         active
-                          ? 'border-[#006A5B] bg-[#006A5B] text-white'
-                          : 'border-[#E2E8F0] bg-[#F8FAFC] text-[#0F172A] hover:bg-[#E6F4F1]/70'
+                          ? 'border-[#0369A1] bg-[#0369A1] text-white'
+                          : 'border-[#E2E8F0] bg-[#F8FAFC] text-[#0F172A] hover:bg-[#E0F2FE]/70'
                       }`}
                     >
                       {bg}
@@ -386,7 +386,7 @@ export const SurgicalStep1: React.FC<SurgicalStep1Props> = ({
             {/* Source / Reliability */}
             <div className="w-full flex flex-col gap-1.5">
               <span className="text-xs font-semibold text-[#0F172A]">{t.step1.sourceReliability}</span>
-              <div className="flex flex-wrap sm:flex-nowrap items-center gap-1.5 bg-[#F8FAFC] rounded-[14px] border border-[#E2E8F0] p-1.5 focus-within:bg-white focus-within:border-[#006A5B] focus-within:ring-2 focus-within:ring-[#006A5B]/20">
+              <div className="flex flex-wrap sm:flex-nowrap items-center gap-1.5 bg-[#F8FAFC] rounded-[14px] border border-[#E2E8F0] p-1.5 focus-within:bg-white focus-within:border-[#0369A1] focus-within:ring-2 focus-within:ring-[#0369A1]/20">
                 <div className="flex items-center gap-1 shrink-0" role="radiogroup" aria-label={t.step1.sourceAria}>
                   {(['Primary (Patient)', 'Secondary (Other)'] as HistorySourceOption[]).map((src) => {
                     const active = s1.source === src;
@@ -397,10 +397,10 @@ export const SurgicalStep1: React.FC<SurgicalStep1Props> = ({
                         role="radio"
                         aria-checked={active}
                         onClick={() => updateStep1({ source: src })}
-                        className={`px-2.5 py-1.5 rounded-[10px] border text-[11px] font-semibold whitespace-nowrap transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#006A5B] ${
+                        className={`px-2.5 py-1.5 rounded-[10px] border text-[11px] font-semibold whitespace-nowrap transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0369A1] ${
                           active
-                            ? 'border-[#006A5B] bg-[#006A5B] text-white'
-                            : 'border-[#E2E8F0] bg-white text-[#0F172A] hover:bg-[#E6F4F1]/60'
+                            ? 'border-[#0369A1] bg-[#0369A1] text-white'
+                            : 'border-[#E2E8F0] bg-white text-[#0F172A] hover:bg-[#E0F2FE]/60'
                         }`}
                       >
                         {t.step1.sourceOptions[src]}
@@ -417,7 +417,7 @@ export const SurgicalStep1: React.FC<SurgicalStep1Props> = ({
                   onChange={(e) => updateStep1({ reliability: e.target.value })}
                   placeholder={t.step1.reliabilityPlaceholder}
                   aria-label={t.step1.reliabilityAria}
-                  className="flex-1 min-w-[100px] bg-white border border-[#E2E8F0] rounded-[10px] text-[#0F172A] placeholder:text-[#64748B] text-[13px] px-2.5 py-1.5 focus:border-[#006A5B] focus:outline-none focus:ring-0"
+                  className="flex-1 min-w-[100px] bg-white border border-[#E2E8F0] rounded-[10px] text-[#0F172A] placeholder:text-[#64748B] text-[13px] px-2.5 py-1.5 focus:border-[#0369A1] focus:outline-none focus:ring-0"
                 />
               </div>
 
@@ -430,7 +430,7 @@ export const SurgicalStep1: React.FC<SurgicalStep1Props> = ({
                   onChange={(e) => updateStep1({ secondarySourceDetail: e.target.value })}
                   placeholder={t.step1.secondarySourcePlaceholder}
                   aria-label={t.step1.secondarySourceAria}
-                  className="w-full min-h-[40px] bg-[#F8FAFC] text-[#0F172A] placeholder:text-[#64748B] text-[13px] px-3 py-2 rounded-[14px] border border-[#006A5B]/45 focus:bg-white focus:border-[#006A5B] focus:ring-2 focus:ring-[#006A5B]/20 focus:outline-none"
+                  className="w-full min-h-[40px] bg-[#F8FAFC] text-[#0F172A] placeholder:text-[#64748B] text-[13px] px-3 py-2 rounded-[14px] border border-[#0369A1]/45 focus:bg-white focus:border-[#0369A1] focus:ring-2 focus:ring-[#0369A1]/20 focus:outline-none"
                 />
               )}
             </div>
@@ -441,11 +441,11 @@ export const SurgicalStep1: React.FC<SurgicalStep1Props> = ({
             {/* 3. Card 2: 1. Chief Complaint (CC) */}
             <section
               aria-labelledby="cc-title"
-              className="bg-white rounded-[20px] p-4 sm:p-5 shadow-[0_8px_30px_rgba(0,0,0,0.05)] border border-[#E2E8F0] flex flex-col gap-2.5"
+              className="bg-white rounded-[20px] p-4 sm:p-5 shadow-[0_8px_24px_-4px_rgba(15,23,42,0.06)] border border-[#E2E8F0] flex flex-col gap-2.5"
             >
               <div className="flex items-center gap-2">
                 <span
-                  className="w-6 h-6 rounded-full bg-[#E6F4F1] text-[#006A5B] flex items-center justify-center text-xs font-semibold tabular-nums shrink-0"
+                  className="w-6 h-6 rounded-full bg-[#E0F2FE] text-[#0369A1] flex items-center justify-center text-xs font-semibold tabular-nums shrink-0"
                   aria-hidden="true"
                 >
                   1
@@ -460,18 +460,18 @@ export const SurgicalStep1: React.FC<SurgicalStep1Props> = ({
                 value={s1.cc}
                 onChange={(e) => updateStep1({ cc: e.target.value })}
                 placeholder={t.step1.ccPlaceholder}
-                className="w-full bg-[#F8FAFC] text-[#0F172A] placeholder:text-[#64748B] text-sm px-3.5 py-2.5 rounded-[14px] border border-[#E2E8F0] focus:bg-white focus:border-[#006A5B] focus:ring-2 focus:ring-[#006A5B]/20 focus:outline-none resize-y transition-colors"
+                className="w-full bg-[#F8FAFC] text-[#0F172A] placeholder:text-[#64748B] text-sm px-3.5 py-2.5 rounded-[14px] border border-[#E2E8F0] focus:bg-white focus:border-[#0369A1] focus:ring-2 focus:ring-[#0369A1]/20 focus:outline-none resize-y transition-colors"
               />
             </section>
 
             {/* 4. Card 3: 2. History of Present Illness (HPI) */}
             <section
               aria-labelledby="hpi-title"
-              className="bg-white rounded-[20px] p-4 sm:p-5 shadow-[0_8px_30px_rgba(0,0,0,0.05)] border border-[#E2E8F0] flex flex-col gap-2.5"
+              className="bg-white rounded-[20px] p-4 sm:p-5 shadow-[0_8px_24px_-4px_rgba(15,23,42,0.06)] border border-[#E2E8F0] flex flex-col gap-2.5"
             >
               <div className="flex items-center gap-2">
                 <span
-                  className="w-6 h-6 rounded-full bg-[#E6F4F1] text-[#006A5B] flex items-center justify-center text-xs font-semibold tabular-nums shrink-0"
+                  className="w-6 h-6 rounded-full bg-[#E0F2FE] text-[#0369A1] flex items-center justify-center text-xs font-semibold tabular-nums shrink-0"
                   aria-hidden="true"
                 >
                   2
@@ -486,7 +486,7 @@ export const SurgicalStep1: React.FC<SurgicalStep1Props> = ({
                 value={s1.hpi}
                 onChange={(e) => updateStep1({ hpi: e.target.value })}
                 placeholder={t.step1.hpiPlaceholder}
-                className="w-full bg-[#F8FAFC] text-[#0F172A] placeholder:text-[#64748B] text-sm px-3.5 py-2.5 rounded-[14px] border border-[#E2E8F0] focus:bg-white focus:border-[#006A5B] focus:ring-2 focus:ring-[#006A5B]/20 focus:outline-none resize-y transition-colors"
+                className="w-full bg-[#F8FAFC] text-[#0F172A] placeholder:text-[#64748B] text-sm px-3.5 py-2.5 rounded-[14px] border border-[#E2E8F0] focus:bg-white focus:border-[#0369A1] focus:ring-2 focus:ring-[#0369A1]/20 focus:outline-none resize-y transition-colors"
               />
             </section>
           </div>
@@ -541,7 +541,7 @@ export const SurgicalStep1: React.FC<SurgicalStep1Props> = ({
             id="home-btn"
             type="button"
             onClick={onBackHome}
-            className="min-h-[44px] inline-flex items-center justify-center gap-1.5 bg-white text-[#0F172A] border border-[#E2E8F0] font-semibold text-sm px-5 py-2.5 rounded-[14px] hover:bg-[#F8FAFC] active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#006A5B] transition-colors whitespace-nowrap shrink-0"
+            className="min-h-[44px] inline-flex items-center justify-center gap-1.5 bg-white text-[#0F172A] border border-[#E2E8F0] font-semibold text-sm px-5 py-2.5 rounded-[14px] hover:bg-[#F8FAFC] active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0369A1] transition-colors whitespace-nowrap shrink-0"
           >
             <ArrowLeft className="w-4 h-4 rtl:rotate-180" aria-hidden="true" />
             <span>{t.step1.homeBtn}</span>
@@ -552,7 +552,7 @@ export const SurgicalStep1: React.FC<SurgicalStep1Props> = ({
             type="submit"
             form="surgical-step1-form"
             disabled={showStudentError}
-            className="w-full min-h-[44px] inline-flex items-center justify-center gap-2 bg-[#006A5B] text-white font-semibold text-sm sm:text-base px-6 py-2.5 rounded-[14px] shadow-[0_6px_20px_rgba(0,106,91,0.22)] hover:bg-[#005549] active:scale-[0.99] disabled:opacity-50 disabled:cursor-not-allowed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#006A5B] focus-visible:ring-offset-2 transition-colors whitespace-nowrap"
+            className="w-full min-h-[44px] inline-flex items-center justify-center gap-2 bg-[#0369A1] text-white font-semibold text-sm sm:text-base px-6 py-2.5 rounded-[14px] shadow-[0_6px_20px_rgba(0,106,91,0.22)] hover:bg-[#005549] active:scale-[0.99] disabled:opacity-50 disabled:cursor-not-allowed focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0369A1] focus-visible:ring-offset-2 transition-colors whitespace-nowrap"
           >
             <span>{t.step1.saveNextBtn}</span>
             <ArrowRight className="w-4 h-4 rtl:rotate-180" aria-hidden="true" />

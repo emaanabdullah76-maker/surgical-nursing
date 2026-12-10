@@ -1,23 +1,23 @@
 @import "tailwindcss";
 
 @theme {
-  --color-primary: #006A5B;
+  --color-primary: #0369A1;
   --color-on-primary: #FFFFFF;
-  --color-primary-container: #E6F4F1;
-  --color-on-primary-container: #006A5B;
+  --color-primary-container: #E0F2FE;
+  --color-on-primary-container: #0369A1;
 
-  --color-secondary: #006A5B;
+  --color-secondary: #0369A1;
   --color-on-secondary: #FFFFFF;
-  --color-secondary-container: #E6F4F1;
-  --color-on-secondary-container: #006A5B;
+  --color-secondary-container: #E0F2FE;
+  --color-on-secondary-container: #0369A1;
 
-  --color-clinical-teal: #006A5B;
-  --color-medical-blue: #006A5B;
+  --color-clinical-teal: #0369A1;
+  --color-medical-blue: #0369A1;
 
-  --color-surface: #F4F7F9;
+  --color-surface: #F4F7FA;
   --color-on-surface: #0F172A;
-  --color-on-surface-variant: #64748B;
-  --color-muted: #64748B;
+  --color-on-surface-variant: #475569;
+  --color-muted: #475569;
   --color-surface-container-lowest: #FFFFFF;
   --color-surface-container-low: #F8FAFC;
   --color-surface-container: #F8FAFC;
@@ -29,8 +29,8 @@
   --color-error-container: #FEF2F2;
   --color-on-error: #FFFFFF;
 
-  --color-success: #006A5B;
-  --color-success-container: #E6F4F1;
+  --color-success: #0369A1;
+  --color-success-container: #E0F2FE;
 
   --font-display: "Afacad Flux", -apple-system, BlinkMacSystemFont, sans-serif;
   --font-body: "Instrument Sans", -apple-system, BlinkMacSystemFont, sans-serif;
@@ -42,8 +42,13 @@
   html {
     font-family: var(--font-body);
     color: #0F172A;
-    background-color: #F4F7F9;
+    background-color: #F4F7FA;
     -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    background-color: #F4F7FA;
+    min-height: 100vh;
   }
 
   h1, h2, h3, h4 {
@@ -60,6 +65,55 @@
   input[type="time"]::-webkit-calendar-picker-indicator {
     opacity: 0.65;
     cursor: pointer;
+  }
+}
+
+.medical-bg-pattern {
+  background-color: #F4F7FA;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(14, 165, 233, 0.10), transparent 70%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cg fill='none' stroke='%230369A1' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' opacity='0.10'%3E%3Cpath d='M28 32c-5-6-14-3-14 5 0 9 14 17 14 17s14-8 14-17c0-8-9-11-14-5z'/%3E%3Cpath d='M18 39h5l3-5 4 9 3-4h5'/%3E%3Cpath d='M118 22v16M110 30h16'/%3E%3Crect x='144' y='54' width='12' height='26' rx='6' transform='rotate(35 150 67)'/%3E%3Cpath d='M146 69l10 6'/%3E%3Cpath d='M42 118a12 12 0 0 0 24 0v-10m-24 10v-10m-4 0h8m16 0h8m-16 12v14a8 8 0 0 0 16 0v-6'/%3E%3Ccircle cx='70' cy='128' r='3'/%3E%3Crect x='110' y='112' width='26' height='34' rx='4' transform='rotate(-12 123 129)'/%3E%3Cpath d='M118 110h10v6h-10z' transform='rotate(-12 123 113)'/%3E%3Cpath d='M117 125h12M118 133h10' transform='rotate(-12 123 129)'/%3E%3Cpath d='M24 152l18-18m-4-4l8 8m-20 12l-4 4'/%3E%3C/g%3E%3C/svg%3E");
+  background-repeat: no-repeat, repeat;
+  background-size: 100% 100%, 180px 180px;
+}
+
+.clinical-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 8px 24px -4px rgba(15, 23, 42, 0.06);
+  transition: all 150ms ease-out;
+}
+
+.clinical-card:hover {
+  border-color: rgba(3, 105, 161, 0.4);
+}
+
+.portal-card-interactive {
+  transition: all 150ms ease-out;
+}
+
+.portal-card-interactive:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px -4px rgba(3, 105, 161, 0.12);
+  border-color: rgba(3, 105, 161, 0.5);
+}
+
+.portal-card-interactive:active {
+  transform: scale(0.98);
+}
+
+.portal-transition {
+  animation: portalFadeSlide 220ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes portalFadeSlide {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
 }
 
@@ -83,6 +137,7 @@
 
   body {
     background: #FFFFFF !important;
+    background-image: none !important;
     color: #0F172A !important;
   }
 
@@ -97,6 +152,7 @@
     padding: 0 !important;
     max-width: 100% !important;
     width: 100% !important;
+    background-color: #FFFFFF !important;
   }
 
   .print-avoid-break {

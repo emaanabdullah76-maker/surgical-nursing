@@ -31,6 +31,9 @@ export interface SurgicalTranslationSet {
     pediatricTitle: string;
     pediatricDesc: string;
     pediatricMeta: string;
+    maternityTitle: string;
+    maternityDesc: string;
+    maternityMeta: string;
     savedDraft: string;
     clear: string;
     resume: string;
@@ -242,7 +245,7 @@ export const SURGICAL_TRANSLATIONS: Record<AppLanguage, SurgicalTranslationSet> 
       subtitle: 'Select your stage and clinical rotation to begin',
       stage2Section: '2nd Stage · Adult Clinic',
       stage2Badge: 'Stage 2',
-      stage3Section: '3rd Stage · Pediatric Clinic',
+      stage3Section: '3rd Stage · Pediatric & Maternal Clinics',
       stage3Badge: 'Stage 3',
       surgicalTitle: 'Surgical Rotation',
       surgicalDesc: '3-Step Surgical Clinical History, PSH & ROS',
@@ -254,6 +257,10 @@ export const SURGICAL_TRANSLATIONS: Record<AppLanguage, SurgicalTranslationSet> 
       pediatricDesc:
         '7-Step Pediatric History, Immunization, Milestones & Printable PDF',
       pediatricMeta: '7 Steps · Opens Pediatric Clinic',
+      maternityTitle: 'Maternal & Neonatal Clinic',
+      maternityDesc:
+        '8-Step Antenatal History, Obstetric Assessment & Printable PDF',
+      maternityMeta: '8 Steps · Opens Maternity Clinic',
       savedDraft: 'Saved draft',
       clear: 'Clear',
       resume: 'Resume',
@@ -543,7 +550,7 @@ export const SURGICAL_TRANSLATIONS: Record<AppLanguage, SurgicalTranslationSet> 
       subtitle: 'قۆناغ و بەشی کلینیکی خۆت هەڵبژێرە بۆ دەستپێکردن',
       stage2Section: 'قۆناغی دووەم · کلینیکی گەورەکان',
       stage2Badge: 'قۆناغی ٢',
-      stage3Section: 'قۆناغی سێیەم · کلینیکی منداڵان',
+      stage3Section: 'قۆناغی سێیەم · کلینیکی منداڵان و دایکایەتی',
       stage3Badge: 'قۆناغی ٣',
       surgicalTitle: 'بەشی نەشتەرگەری',
       surgicalDesc: 'مێژووی نەخۆشی نەشتەرگەری، PSH و پشکنینی کۆئەندامەکان لە ٣ هەنگاودا',
@@ -555,6 +562,10 @@ export const SURGICAL_TRANSLATIONS: Record<AppLanguage, SurgicalTranslationSet> 
       pediatricDesc:
         'مێژووی پەرستاری منداڵان لە ٧ هەنگاودا، کوتان، قۆناغەکانی گەشە و ڕاپۆرتی PDF',
       pediatricMeta: '٧ هەنگاو · کردنەوەی کلینیکی منداڵان',
+      maternityTitle: 'کلینیکی دایکایەتی و نەوجێوانان',
+      maternityDesc:
+        'مێژووی دووگیانی لە 8 هەنگاودا، هەڵسەنگاندنی منداڵبوون و ڕاپۆرتی PDF',
+      maternityMeta: '8 هەنگاو · کردنەوەی کلینیکی دایکایەتی',
       savedDraft: 'ڕەشنووسی پاشەکەوتکراو',
       clear: 'سڕینەوە',
       resume: 'بەردەوامبوون',

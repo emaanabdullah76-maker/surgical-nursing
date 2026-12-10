@@ -22,7 +22,7 @@ export const DeveloperFooter: React.FC = () => {
   return (
     <>
       <footer className="no-print w-full py-5 px-4 flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-3 text-center">
-        <p className="text-xs font-medium text-[#64748B]">
+        <p className="text-xs font-medium text-[#475569]">
           {t.home.footer}
         </p>
         <span className="hidden sm:inline text-[#CBD5E1]" aria-hidden="true">
@@ -32,7 +32,7 @@ export const DeveloperFooter: React.FC = () => {
           id="developer-contact-btn"
           type="button"
           onClick={() => setShowDevModal(true)}
-          className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#E6F4F1] text-[#006A5B] text-xs font-semibold border border-[#006A5B]/20 hover:bg-[#006A5B] hover:text-white transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#006A5B]"
+          className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#E0F2FE] text-[#0369A1] text-xs font-semibold border border-[#0369A1]/20 hover:bg-[#0369A1] hover:text-white transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0369A1]"
         >
           <User className="w-3 h-3" aria-hidden="true" />
           <span>{t.home.devContact}</span>
@@ -45,7 +45,7 @@ export const DeveloperFooter: React.FC = () => {
           aria-modal="true"
           aria-labelledby="dev-modal-title"
           onClick={() => setShowDevModal(false)}
-          className="no-print fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#0F172A]/40 backdrop-blur-sm animate-in fade-in duration-150"
+          className="no-print fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#0F172A]/40 backdrop-blur-sm portal-transition"
         >
           <div
             onClick={(e) => e.stopPropagation()}
@@ -60,7 +60,7 @@ export const DeveloperFooter: React.FC = () => {
                 type="button"
                 onClick={() => setShowDevModal(false)}
                 aria-label={t.home.close}
-                className="w-8 h-8 rounded-full bg-[#F8FAFC] hover:bg-[#E2E8F0] text-[#64748B] hover:text-[#0F172A] flex items-center justify-center transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#006A5B]"
+                className="w-8 h-8 rounded-full bg-[#F8FAFC] hover:bg-[#E2E8F0] text-[#475569] hover:text-[#0F172A] flex items-center justify-center transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0369A1]"
               >
                 <X className="w-4 h-4" />
               </button>
@@ -68,7 +68,7 @@ export const DeveloperFooter: React.FC = () => {
 
             {/* Profile Content */}
             <div className="flex flex-col items-center text-center gap-3 py-1">
-              <div className="w-16 h-16 rounded-full bg-[#E6F4F1] border-2 border-[#006A5B]/20 flex items-center justify-center text-[#006A5B] shadow-inner">
+              <div className="w-16 h-16 rounded-full bg-[#E0F2FE] border-2 border-[#0369A1]/20 flex items-center justify-center text-[#0369A1] shadow-inner">
                 <GraduationCap className="w-8 h-8" aria-hidden="true" />
               </div>
 
@@ -76,7 +76,7 @@ export const DeveloperFooter: React.FC = () => {
                 <h4 className="font-display text-lg font-bold text-[#0F172A]">
                   {t.home.devName}
                 </h4>
-                <p className="text-xs sm:text-sm font-medium text-[#64748B] max-w-[260px] leading-relaxed">
+                <p className="text-xs sm:text-sm font-medium text-[#475569] max-w-[260px] leading-relaxed">
                   {t.home.devRole}
                 </p>
               </div>
@@ -86,22 +86,22 @@ export const DeveloperFooter: React.FC = () => {
                 href={DEVELOPER_FB_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full mt-2 p-3.5 rounded-[16px] bg-[#F8FAFC] border border-[#E2E8F0] hover:bg-[#E6F4F1] hover:border-[#006A5B]/40 transition-colors flex items-center justify-between gap-3 text-start group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#006A5B]"
+                className="w-full mt-2 p-3.5 rounded-[16px] bg-[#F8FAFC] border border-[#E2E8F0] hover:bg-[#E0F2FE] hover:border-[#0369A1]/40 transition-colors flex items-center justify-between gap-3 text-start group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0369A1]"
               >
                 <div className="flex items-center gap-3 min-w-0">
                   <div className="w-9 h-9 rounded-full bg-[#1877F2] text-white flex items-center justify-center font-bold text-sm shrink-0">
                     f
                   </div>
                   <div className="flex flex-col min-w-0">
-                    <span className="text-xs font-semibold text-[#0F172A] group-hover:text-[#006A5B] transition-colors truncate">
+                    <span className="text-xs font-semibold text-[#0F172A] group-hover:text-[#0369A1] transition-colors truncate">
                       {t.home.devFbLabel}
                     </span>
-                    <span className="text-[11px] text-[#64748B] truncate">
+                    <span className="text-[11px] text-[#475569] truncate">
                       facebook.com/share
                     </span>
                   </div>
                 </div>
-                <ExternalLink className="w-4 h-4 text-[#64748B] group-hover:text-[#006A5B] shrink-0 rtl:rotate-180" />
+                <ExternalLink className="w-4 h-4 text-[#475569] group-hover:text-[#0369A1] shrink-0 rtl:rotate-180" />
               </a>
             </div>
 
@@ -109,7 +109,7 @@ export const DeveloperFooter: React.FC = () => {
             <button
               type="button"
               onClick={() => setShowDevModal(false)}
-              className="w-full min-h-[42px] px-4 py-2.5 rounded-[14px] bg-[#006A5B] text-white text-sm font-semibold hover:bg-[#005549] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#006A5B]"
+              className="w-full min-h-[42px] px-4 py-2.5 rounded-[14px] bg-[#0369A1] text-white text-sm font-semibold hover:bg-[#075985] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0369A1]"
             >
               {t.home.close}
             </button>

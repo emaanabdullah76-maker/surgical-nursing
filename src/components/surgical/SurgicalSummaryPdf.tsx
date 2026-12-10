@@ -207,12 +207,12 @@ export const SurgicalSummaryPdf: React.FC<SurgicalSummaryPdfProps> = ({
   };
 
   return (
-    <div className="min-h-[calc(100vh-3.5rem)] w-full max-w-[794px] mx-auto flex flex-col justify-between">
+    <div className="min-h-[calc(100vh-3.5rem)] portal-transition w-full max-w-[794px] mx-auto flex flex-col justify-between">
       <div className="flex flex-col gap-3.5 px-4 pt-4 pb-6">
         {/* Top Action Header */}
         <header className="no-print flex items-center justify-between gap-2">
           <div className="flex flex-col">
-            <span className="text-[13px] font-semibold text-[#006A5B]">
+            <span className="text-[13px] font-semibold text-[#0369A1]">
               {t.pdf.topSubtitle}
             </span>
             <span className="text-xs font-medium text-[#64748B]">
@@ -227,7 +227,7 @@ export const SurgicalSummaryPdf: React.FC<SurgicalSummaryPdfProps> = ({
             >
               {t.pdf.allRotations}
             </button>
-            <span className="px-2 py-0.5 rounded-[8px] bg-[#E6F4F1] text-[#006A5B] text-xs font-semibold">
+            <span className="px-2 py-0.5 rounded-[8px] bg-[#E0F2FE] text-[#0369A1] text-xs font-semibold">
               {t.pdf.ready}
             </span>
           </div>
@@ -237,7 +237,7 @@ export const SurgicalSummaryPdf: React.FC<SurgicalSummaryPdfProps> = ({
           <div
             role="status"
             aria-live="polite"
-            className="no-print px-3.5 py-2 rounded-[14px] bg-[#E6F4F1] text-[#006A5B] border border-[#006A5B]/25 text-xs font-medium"
+            className="no-print px-3.5 py-2 rounded-[14px] bg-[#E0F2FE] text-[#0369A1] border border-[#0369A1]/25 text-xs font-medium"
           >
             {exportMessage}
           </div>
@@ -254,7 +254,7 @@ export const SurgicalSummaryPdf: React.FC<SurgicalSummaryPdfProps> = ({
             color: '#0F172A',
             borderColor: '#E2E8F0',
           }}
-          className={`print-report-sheet rounded-[20px] p-4 sm:p-6 shadow-[0_8px_30px_rgba(0,0,0,0.05)] border flex flex-col gap-[14px] ${
+          className={`print-report-sheet rounded-[20px] p-4 sm:p-6 shadow-[0_8px_24px_-4px_rgba(15,23,42,0.06)] border flex flex-col gap-[14px] ${
             isRtl ? "font-['Noto_Sans_Arabic',sans-serif]" : ''
           }`}
         >
@@ -263,17 +263,17 @@ export const SurgicalSummaryPdf: React.FC<SurgicalSummaryPdfProps> = ({
             style={{ backgroundColor: '#FFFFFF' }}
             className="pdf-section flex flex-col gap-2.5 h-auto"
           >
-            {/* Report Header: Auto height, gap-2, pt-4 pb-5 px-6, border-b-2 border-[#006A5B] */}
+            {/* Report Header: Auto height, gap-2, pt-4 pb-5 px-6, border-b-2 border-[#0369A1] */}
             <header
               style={{
                 breakInside: 'avoid',
                 backgroundColor: '#FFFFFF',
               }}
-              className="h-auto flex flex-col items-center justify-center gap-2 pt-4 pb-5 px-6 border-b-2 border-[#006A5B]"
+              className="h-auto flex flex-col items-center justify-center gap-2 pt-4 pb-5 px-6 border-b-2 border-[#0369A1]"
             >
               <div className="flex items-center justify-center gap-2">
                 <span
-                  style={{ backgroundColor: '#E6F4F1', color: '#006A5B' }}
+                  style={{ backgroundColor: '#E0F2FE', color: '#0369A1' }}
                   className="w-7 h-7 rounded-full flex items-center justify-center shrink-0"
                   aria-hidden="true"
                 >
@@ -287,7 +287,7 @@ export const SurgicalSummaryPdf: React.FC<SurgicalSummaryPdfProps> = ({
                 </span>
               </div>
               <h1
-                style={{ color: '#006A5B' }}
+                style={{ color: '#0369A1' }}
                 className="font-display text-[16px] sm:text-[17px] font-bold leading-relaxed text-center tracking-tight"
               >
                 {bannerMain || bannerOrg}
@@ -302,8 +302,8 @@ export const SurgicalSummaryPdf: React.FC<SurgicalSummaryPdfProps> = ({
             >
               <div
                 style={{
-                  backgroundColor: '#E6F4F1',
-                  color: '#006A5B',
+                  backgroundColor: '#E0F2FE',
+                  color: '#0369A1',
                   borderColor: '#E2E8F0',
                 }}
                 className="px-2.5 py-1 text-[12px] font-bold border-b"
@@ -399,8 +399,8 @@ export const SurgicalSummaryPdf: React.FC<SurgicalSummaryPdfProps> = ({
           >
             <div
               style={{
-                backgroundColor: '#E6F4F1',
-                color: '#006A5B',
+                backgroundColor: '#E0F2FE',
+                color: '#0369A1',
                 borderColor: '#E2E8F0',
                 breakAfter: 'avoid',
               }}
@@ -441,7 +441,7 @@ export const SurgicalSummaryPdf: React.FC<SurgicalSummaryPdfProps> = ({
                     <div key={cond} className="flex items-center gap-1.5 min-w-0">
                       <span
                         aria-hidden="true"
-                        style={{ color: checked ? '#006A5B' : '#64748B' }}
+                        style={{ color: checked ? '#0369A1' : '#64748B' }}
                         className="text-[11px] leading-none font-bold shrink-0"
                       >
                         {checked ? '☑' : '☐'}
@@ -480,8 +480,8 @@ export const SurgicalSummaryPdf: React.FC<SurgicalSummaryPdfProps> = ({
           >
             <div
               style={{
-                backgroundColor: '#E6F4F1',
-                color: '#006A5B',
+                backgroundColor: '#E0F2FE',
+                color: '#0369A1',
                 borderColor: '#E2E8F0',
                 breakAfter: 'avoid',
               }}
@@ -651,8 +651,8 @@ export const SurgicalSummaryPdf: React.FC<SurgicalSummaryPdfProps> = ({
           >
             <div
               style={{
-                backgroundColor: '#E6F4F1',
-                color: '#006A5B',
+                backgroundColor: '#E0F2FE',
+                color: '#0369A1',
                 borderColor: '#E2E8F0',
                 breakAfter: 'avoid',
               }}
@@ -816,8 +816,8 @@ export const SurgicalSummaryPdf: React.FC<SurgicalSummaryPdfProps> = ({
           >
             <div
               style={{
-                backgroundColor: '#E6F4F1',
-                color: '#006A5B',
+                backgroundColor: '#E0F2FE',
+                color: '#0369A1',
                 borderColor: '#E2E8F0',
                 breakAfter: 'avoid',
               }}
@@ -908,8 +908,8 @@ export const SurgicalSummaryPdf: React.FC<SurgicalSummaryPdfProps> = ({
                   >
                     <div
                       style={{
-                        backgroundColor: idx % 2 === 0 ? '#E6F4F1' : '#F8FAFC',
-                        color: idx % 2 === 0 ? '#006A5B' : '#0F172A',
+                        backgroundColor: idx % 2 === 0 ? '#E0F2FE' : '#F8FAFC',
+                        color: idx % 2 === 0 ? '#0369A1' : '#0F172A',
                         borderColor: '#E2E8F0',
                       }}
                       className="px-1.5 py-0.5 font-bold text-[9.5px] border-b break-words"
@@ -926,7 +926,7 @@ export const SurgicalSummaryPdf: React.FC<SurgicalSummaryPdfProps> = ({
                           >
                             <span
                               aria-hidden="true"
-                              style={{ color: checked ? '#006A5B' : '#64748B' }}
+                              style={{ color: checked ? '#0369A1' : '#64748B' }}
                               className="text-[10.5px] leading-none font-bold shrink-0 mt-0.5"
                             >
                               {checked ? '☑' : '☐'}
@@ -983,7 +983,7 @@ export const SurgicalSummaryPdf: React.FC<SurgicalSummaryPdfProps> = ({
 
             {/* Line 2 (Bold): Developed by AB EMAAN */}
             <p
-              style={{ color: '#006A5B', textAlign: 'center' }}
+              style={{ color: '#0369A1', textAlign: 'center' }}
               className="block text-[10.5px] sm:text-[11px] font-bold leading-relaxed tracking-wide text-center"
             >
               {t.pdf.attributionDev}
@@ -991,14 +991,14 @@ export const SurgicalSummaryPdf: React.FC<SurgicalSummaryPdfProps> = ({
 
             {/* Line 3: Facebook — Ab Emaan */}
             <p
-              style={{ color: '#006A5B', textAlign: 'center' }}
+              style={{ color: '#0369A1', textAlign: 'center' }}
               className="block text-[10px] font-semibold leading-relaxed tracking-wide text-center"
             >
               <a
                 href={DEVELOPER_FB_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                style={{ color: '#006A5B', textDecoration: 'none' }}
+                style={{ color: '#0369A1', textDecoration: 'none' }}
                 className="hover:underline"
               >
                 {t.pdf.attributionFb}
@@ -1023,7 +1023,7 @@ export const SurgicalSummaryPdf: React.FC<SurgicalSummaryPdfProps> = ({
             id="back-btn"
             type="button"
             onClick={onEdit}
-            className="min-h-[44px] inline-flex items-center justify-center gap-1.5 bg-white text-[#0F172A] border border-[#E2E8F0] font-semibold text-sm px-4 sm:px-5 py-2.5 rounded-[14px] hover:bg-[#F8FAFC] active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#006A5B] transition-colors whitespace-nowrap shrink-0"
+            className="min-h-[44px] inline-flex items-center justify-center gap-1.5 bg-white text-[#0F172A] border border-[#E2E8F0] font-semibold text-sm px-4 sm:px-5 py-2.5 rounded-[14px] hover:bg-[#F8FAFC] active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0369A1] transition-colors whitespace-nowrap shrink-0"
           >
             <ArrowLeft className="w-4 h-4 rtl:rotate-180" aria-hidden="true" />
             <span>{t.pdf.editBtn}</span>
@@ -1032,7 +1032,7 @@ export const SurgicalSummaryPdf: React.FC<SurgicalSummaryPdfProps> = ({
           <button
             type="button"
             onClick={() => window.print()}
-            className="min-h-[44px] inline-flex items-center justify-center gap-1.5 bg-[#E6F4F1] text-[#006A5B] border border-[#006A5B]/25 font-semibold text-sm px-4 py-2.5 rounded-[14px] hover:bg-[#E6F4F1]/80 active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#006A5B] transition-colors whitespace-nowrap shrink-0"
+            className="min-h-[44px] inline-flex items-center justify-center gap-1.5 bg-[#E0F2FE] text-[#0369A1] border border-[#0369A1]/25 font-semibold text-sm px-4 py-2.5 rounded-[14px] hover:bg-[#E0F2FE]/80 active:scale-[0.99] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0369A1] transition-colors whitespace-nowrap shrink-0"
           >
             <Printer className="w-4 h-4" aria-hidden="true" />
             <span className="hidden sm:inline">{t.pdf.printBtn}</span>
@@ -1043,7 +1043,7 @@ export const SurgicalSummaryPdf: React.FC<SurgicalSummaryPdfProps> = ({
             type="button"
             disabled={exporting}
             onClick={handleDownloadPdf}
-            className="w-full min-h-[44px] inline-flex items-center justify-center gap-2 bg-[#006A5B] text-white font-semibold text-sm sm:text-base px-5 py-2.5 rounded-[14px] shadow-[0_6px_20px_rgba(0,106,91,0.22)] hover:bg-[#005549] active:scale-[0.99] disabled:opacity-60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#006A5B] focus-visible:ring-offset-2 transition-colors whitespace-nowrap"
+            className="w-full min-h-[44px] inline-flex items-center justify-center gap-2 bg-[#0369A1] text-white font-semibold text-sm sm:text-base px-5 py-2.5 rounded-[14px] shadow-[0_6px_20px_rgba(0,106,91,0.22)] hover:bg-[#005549] active:scale-[0.99] disabled:opacity-60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0369A1] focus-visible:ring-offset-2 transition-colors whitespace-nowrap"
           >
             {exporting ? (
               <>
