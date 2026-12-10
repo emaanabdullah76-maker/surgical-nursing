@@ -558,7 +558,7 @@ export const SURGICAL_TRANSLATIONS: Record<AppLanguage, SurgicalTranslationSet> 
       savedDraft: 'ڕەشنووسی پاشەکەوتکراو',
       clear: 'سڕینەوە',
       resume: 'بەردەوامبوون',
-      footer: 'پەرەپێدراوە لەلایەن Ab Emaan · کۆلێژی ئەندازیاری',
+      footer: 'گەشەپێدراوە لەلایەن Ab Emaan · کۆلێژی ئەندازیاری',
       devContact: 'پەیوەندی بە گەشەپێدەر',
       devModalTitle: 'زانیاری گەشەپێدەر',
       devName: 'Ab Emaan',

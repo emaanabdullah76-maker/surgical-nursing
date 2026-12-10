@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react';
+import { DeveloperFooter } from './components/DeveloperFooter';
 import { HomeView } from './components/HomeView';
 import { TopNavHeader } from './components/TopNavHeader';
 import { SurgicalStep1 } from './components/surgical/SurgicalStep1';
@@ -168,6 +169,7 @@ function AppContent() {
           </div>
         </div>
       )}
+      <DeveloperFooter />
     </div>
   );
 }
